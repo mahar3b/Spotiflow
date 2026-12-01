@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,Felipe e Rodrigo - PÃ³s - Ao Vivo,52,1,1753049,-299424,11837908,107325808,,br
+2,=,JoÃ£o Gustavo e Murilo - Postinho de Gasolina (w/ Grelo),115,1,1493337,-208725,9659042,134354489,,br
+3,+1,"MC Jvila - Geme Baixo (w/ Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino)",56,3,1021638,-149319,7432451,42996678,,br
+4,-1,Felipe e Rodrigo - Eu Me Rendo - Ao Vivo,24,3,1019325,-185712,7114236,24662677,,br
+5,+1,NATTAN - Aproveita Que Eu TÃ´ Brigado - Ao Vivo (w/ ZÃ© Vaqueiro),225,5,892876,-104665,5434296,94476004,,br
+6,-1,Hugo & Guilherme - Flash (Minha Mente) ð  (w/ ZÃ© Vaqueiro),45,3,889393,-114210,5638960,38853968,,br
+7,=,Netto Brito - Mega Hair - Ao Vivo (w/ Luan Pereira),45,3,822109,-101578,5351491,40515216,,br
+8,+10,"DG e BatidÃ£o Stronda - Resenha 011 (w/ Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari)",3,8,813159,+111077,1904450,1904450,,br
+9,=,Danilo e Davi - Eu NÃ£o Sou Terapia - Ao Vivo,199,8,735123,-105686,4808002,80723096,,br
+10,+1,Hugo & Guilherme - Flash - Ao Vivo,99,3,730166,-91122,4806492,63963692,,br
+11,-1,ZÃ© Neto & Cristiano - Cadeira Cativa - Ao Vivo,234,1,726781,-110018,4842124,178665864,,br
+12,-4,"MC Jvila - Puxa o LanÃ§a (w/ KayBlack, Veigh, Vulgo FK, Honaiser, Nagalli, Stick, Toledo)",89,4,724726,-124814,5330380,56669833,,br
+13,+1,"DG e BatidÃ£o Stronda - Resenha dos Amigos 2.0 ( Especial ) (w/ Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda)",14,13,699207,-33279,3571780,5641362,,br
+14,+3,Jeninho - PeÃ£o Todo Tatuado (w/ Mariana Fagundes),254,1,653630,-52280,3782179,180980339,,br
+15,-3,Felipe e Rodrigo - Ignora (Ao Vivo),360,6,643295,-95733,4341295,202382696,,br
+16,-1,"MC Leozinho ZS - Ta Pedindo Toma (w/ MC Murilo MT, Mc DR, DJ JHOW BEATS, MC RN do CapÃ£o, Mc Pelourinho)",125,2,641636,-87595,4588519,95606683,,br
+17,-1,"ZÃ© Neto & Cristiano - Oi, Tudo Bem? - Ao Vivo",222,8,615238,-101943,3900398,80780167,,br
+18,-5,TOKIODK - DESFILE BÃLICO (w/ Pietro Zucaratto),19,5,592366,-143369,5252256,10993478,,br
+19,=,Felipe e Rodrigo - Fala Pra Sua Saudade - Ao Vivo,24,4,582998,-108280,4074492,16443977,,br
+20,+1,CountryBeat - Um PeÃ£o Desse (w/ Mari Fernandez),115,5,568515,-76208,3664979,72586101,,br
+21,-1,ZÃ© Felipe - Ai BebÃª (w/ Felipe Amorim),13,14,545772,-124933,3835839,5992502,,br
+22,=,"MC GP - Nada Pra Fazer (Casa das P*) (w/ MC Meno K, Mc IG, Brenninho VJ, Aaron Modesto, DJ Glenner, DJ Menor PR, Dj Daltin no Beat, MC Jvila, MC Ryan SP, Mc Dena, Mc NegÃ£o Original, Vulgo FK)",44,14,538762,-79480,4017817,18723208,,br
+23,=,Guilherme & Benuto - Eu Duvido - Ao Vivo (w/ Panda),248,14,529378,-80608,3355574,107371956,,br
+24,=,Panda - Eu Te Seguro - Ao Vivo (w/ MJ Records),436,1,527496,-66469,3506892,357453553,,br
+25,=,"MC Jvila - EXAGERADO (w/ MC Meno K, Mc Rodrigo do CN, DJ Glenner)",155,5,518673,-73918,3719684,81107167,,br
+26,+1,Felipe e Rodrigo - Dois Gumes (Ao Vivo),248,16,507300,-78956,3220493,86544248,,br
+27,-1,"Oldilla - Cuida do Pet (w/ Mc Iguinho Ct, MC Willian, Aaron Modesto, Mc NegÃ£o Original, DU'L, Dj Aladin GDB)",182,1,502510,-87363,3863186,152591191,,br
+28,+2,Henrique & Juliano - Ãltima Saudade (Ao Vivo),237,14,500937,-47096,3122880,104913478,,br
+29,-1,"Mc JacareÌ - Pau Pra Toda Obra (w/ MC Ryan SP, Mc Lele JP, Mc IG)",161,1,481010,-73016,3458128,115183843,,br
+30,-1,JÃºnior e CÃ©zar - Cheiro De Culpado - Ao Vivo,380,3,475426,-73568,3289915,178239674,,br
+31,=,Murilo Huff - SÃ³ Com Ela - Ao Vivo (w/ Matheus Fernandes),164,6,462907,-62887,2981623,91666670,,br
+32,=,DJ Biel do Furduncinho - Mentira ou Verdade (w/ MC Jvila),84,13,460660,-54551,3293798,35960543,,br
+33,=,CountryBeat - Pegada Bruta (w/ Mariana Fagundes),58,30,450766,-61120,2871129,23207913,,br
+34,=,Luan Santana - OLHA A MORAL - Ao Vivo,18,32,446082,-62085,2776111,6941897,,br
+35,=,ZÃ© Neto & Cristiano - Plano C - Ao Vivo,87,18,441422,-64465,2911174,34810381,,br
+36,+1,"Mc Lele JP - Famoso ÃmÃ£ | O poderoso chatÃ£o (w/ Mc Poze do Rodo, MC Leozinho ZS, DJ GORDINHO DA VF)",253,1,435527,-51535,3039442,164265296,,br
+37,+1,Pedro e Benicio - LembranÃ§a Boa,185,17,418005,-53599,2756176,67781888,,br
+38,-2,"MC VN Cria - Ritmo Era Uma Vez (Fantasy) (w/ MC BF, DJ Oreia 074, Fortuna Music Group)",42,15,413486,-78333,3246492,20016068,,br
+39,+1,Mari Fernandez - Telefone Sem Fio - Ao Vivo,109,15,402987,-52050,2704134,40401063,,br
+40,+10,"DG e BatidÃ£o Stronda - Resenha dos Amigos 3.0 ( Especial ) (w/ Iguzin, DLIMA7, Bernardo Gomes, Davi Motta, Du Love, Ana Liz, Sofia Reis)",7,40,401723,+8246,1893905,1893905,,br
+41,-2,"dj andreoli - Menos Foco Mais Ansiedade (Ce Ta Nervosa) (w/ Mc JacareÌ, MC Ryan SP, MC LUUKY, Mc Lele JP, ZANOLINI)",182,8,397779,-65248,2980020,90789879,,br
+42,+1,Wesley SafadÃ£o - Displicente - Ao Vivo (w/ Rey Vaqueiro),198,24,379916,-31476,2217091,61187115,,br
+43,-2,Danilo e Davi - Mulher Nunca Foi Pra Menino - Ao Vivo,122,25,378147,-56599,2539997,37849976,,br
+44,+4,"Mc IG - Contagem Regressiva 2 (w/ MC Ryan SP, MenÃ³ ProdÃ­gio, MC Meno K, Dj TC, MC Jvila, MUC4, Mc Lele JP)",48,37,363256,-37621,2523813,13024064,,br
+45,+1,"Panda - Baqueado - Ao Vivo (w/ Ãcaro e Gilmar, MJ Records)",602,8,363074,-41066,2252605,277873419,,br
+46,+10,"ZezÃ© Di Camargo & Luciano - IrmÃ£o da Lua, Amigo das Estrelas",223,11,360843,-5488,1949533,68487247,,br
+47,=,"DJ Oreia - DiÃ¡rio de um Cafajeste (w/ Mc Lele JP, MC Meno K, MC Ryan SP, MC Tuto, Mc NegÃ£o Original)",384,1,360011,-41692,2438717,241697698,,br
+48,+5,Grupo Menos Ã Mais - P do Pecado - Ao Vivo (w/ Simone Mendes),578,1,359881,-25904,2094472,482493732,,br
+49,-7,Felipe e Rodrigo - Cuidar de Mim - Ao Vivo,24,40,354586,-67166,2494633,8321153,,br
+50,-5,Jorge & Mateus - Primavera,38,20,351530,-56136,2309830,15293472,,br
+51,-2,"Mc JacareÌ - CarnÃ­voro (w/ Mc Lele JP, Mc NegÃ£o Original, DJ Japa NK)",310,1,349164,-46743,2604074,190099304,,br
+52,-8,"Mc Iguinho Ct - GRWM (w/ Dj Aladin GDB, MC Willian, MC LUUKY, MC GP, DU'L)",104,10,342736,-66776,2855010,51153253,,br
+53,+5,Vitinho Imperador - Eu Me Apaixonei,467,3,340865,-19212,2026223,281232438,,br
+54,-3,Kaique e Felipe - Imagina Se Me Odiasse - Ao Vivo,79,50,339343,-49254,1996593,20563183,,br
+55,-3,JoÃ£o Gustavo e Murilo - Nem Balancei (w/ Panda),52,28,327940,-58019,2208251,20935943,,br
+56,-2,Diego & Victor Hugo - TubarÃµes - Ao Vivo,654,1,324972,-49058,2255219,457015168,,br
+57,+8,Turma do Pagode - Bebe e Vem Me Procurar / Quem Ama Sente Saudade (Ao Vivo) (w/ Grupo Menos Ã Mais),905,10,322719,-25868,1961211,255216414,,br
+58,+20,Iguzin - Oh Galega da Porra | Meu VÃ­cio Ã© Galega (w/ DLIMA7),4,58,322192,+4171,1076119,1076119,,br
+59,-4,Kaique e Felipe - Role Perfeito - Ao Vivo (w/ CountryBeat),129,49,317646,-54803,2024944,32787074,,br
+60,+7,Danilo e Davi - NÃ£o Mexe nas Minhas Gavetas - Ao Vivo,304,8,314325,-31077,2017856,128054472,,br
+61,-2,"MC Ryan SP - SET BOCA 09 (w/ MC Meno K, MC GP, Dj Daltin no Beat, MC Jvila, Mc Lele JP, Mc Leozin, Mc Bruninho da Praia, DJ Glenner)",99,21,313604,-43177,2303537,38241269,,br
+62,=,Henry Freitas - Me Fala Qual Necessidade - Ao Vivo,303,12,313556,-35180,2134729,96656625,,br
+63,-6,ZÃ© Vaqueiro - Traidor (w/ Paula Fernandes),66,45,312651,-49455,2174858,19858565,,br
+64,=,"Mc Neguinho do Morro - QUANDO EU TOMO GIN DE 10 (w/ MC NINA, MITOS ENTRETENIMENTO)",144,22,310492,-38099,2288531,52347721,,br
+65,-2,"DJ Japa NK - Posso AtÃ© NÃ£o Te Dar Flores (w/ MC Meno K, MC Ryan SP, Mc JacareÌ, DJ DAVI DOGDOG)",437,1,308314,-40286,2220727,415445235,,br
+66,+15,"DG e BatidÃ£o Stronda - Resenha dos Amigos 1.0 ( Especial ) (w/ Iguzin, DLIMA7, Bernardo Gomes, Davi Motta, Sofia Reis, Ana Liz)",5,66,308199,-6713,1278469,1278469,,br
+67,-7,Henrique & Juliano - Saudade De Quem Eu Sou (Ao Vivo),237,36,307900,-44955,1934474,67870244,,br
+68,-2,Diego & Victor Hugo - MoÃ§a Pra Casar - Ao Vivo,134,29,302823,-45690,1986149,40689084,,br
+69,+6,Grupo Menos Ã Mais - CoraÃ§Ã£o Partido (CorazÃ³n PartÃ­o) - Ao Vivo,820,1,300311,-23708,1826717,485827399,,br
+70,-2,George Henrique & Rodrigo - Uma Galera Chora - Ao Vivo (w/ ZÃ© Neto & Cristiano),45,42,300198,-43887,1905316,14106868,,br
+71,-10,Murilo Huff - Saudade Estranha - Du Nada - Ao Vivo,94,13,296939,-55118,2218844,38952785,,br
+72,-3,Danilo e Davi - Apaga Apaga Apaga - Ao Vivo,748,1,295822,-44769,2206840,391186026,,br
+73,-1,"Deu BÃ£o - Exigente (w/ Luan Pereira, Bison e Comassetto)",26,33,292570,-40084,2074837,9293491,,br
+74,-3,MarÃ­lia MendonÃ§a - Foi por ConveniÃªncia,339,15,290877,-45988,2050649,92107592,,br
+75,-5,Pedro e Benicio - OS CARA MEXE (w/ Diego & Victor Hugo),34,51,290179,-48451,2057851,10081999,,br
+76,+4,Henrique & Juliano - Seja Ex (Ao Vivo),237,41,285646,-29887,1874482,68219124,,br
+77,+2,Matheus Vargas - Desocupa (w/ Cleber & Cauan),396,22,283025,-34334,1784600,113691687,,br
+78,-4,Matheus & Kauan - Meu SilÃªncio - Ao Vivo (w/ Simone Mendes),199,23,280063,-46043,1891348,68987027,,br
+79,-6,Ãcaro e Gilmar - Imagina VocÃª,87,20,278212,-54180,1972034,34601950,,br
+80,-3,"2ZDinizz - Beatriz (w/ Leborato, HHR)",334,12,275354,-42909,2396658,111119756,,br
+81,+3,Ferrugem - ArrependidaÃ§o,268,18,274349,-35901,1803308,87627049,,br
+82,+1,"Mc JacareÌ - Ã Ruim Ver Os Outros Vivendo (Ex Ã Ex) (w/ Mc IG, MC Tuto)",78,59,274184,-38041,1975528,18221464,,br
+83,+7,Henrique & Juliano - AtÃ© VocÃª Voltar,1296,33,271982,-26603,1799685,141617823,,br
+84,+12,"PEDRO SAMPAIO - BATE COXA (w/ Mc Iguinho Ct, Gordinho Bolado, MC Marsha)",3,67,270652,-16849,869066,869066,,br
+85,+6,LegiÃ£o Urbana - Tempo Perdido,1153,40,270248,-28183,2075001,213291611,,br
+86,-10,Hugo & Guilherme - No Peito do Cara - Ao Vivo,22,42,269295,-54171,2047084,6418534,,br
+87,+1,Kamisa 10 - 5 Letras - Ao Vivo,76,57,268267,-31375,1723457,17813132,,br
+88,-1,"Panda - Calcinha de Renda - Ao Vivo (w/ Gusttavo Lima, MJ Records)",328,8,267276,-35202,1200142,109532050,,br
+89,=,"Rincon - NÃ£o Ã© Pressa, Ã© PressÃ£o (w/ Ana Castela, DJ BOSS)",102,8,266804,-32195,1665624,39330328,,br
+90,+3,"Mc NegÃ£o Original - Vou pela Madrugada (w/ MC Jvila, MC Willian, DJ Japa NK, MC Meno K, DJ Guh Mix)",508,18,266769,-28523,1760195,153764832,,br
+91,+9,Luan Pereira - HOLLYWOOD - Ao Vivo (w/ Heitor Santos),10,91,266036,-13567,1563891,2166955,,br
+92,-7,"Mc IG - Mente Barulhenta (w/ Mc Lele JP, DJ Oreia, DJ Noiskita)",210,9,265928,-40169,2088337,89864285,,br
+93,-11,Lucas & Higor - Flash - Ao Vivo,120,13,263496,-49856,1747041,36298444,,br
+94,+3,Heitor Santos - Noite Fracassada,113,35,262935,-19371,1657708,29348296,,br
+95,-9,"MC Ryan SP - Bandoleira (w/ Nego Trufa, DJ Glenner, Dj Daltin no Beat, MC Meno K, Mc Lele JP, MC Jvila)",46,23,261106,-41415,2061093,16444755,,br
+96,-1,Henrique & Juliano - Amor Dos Outros (Ao Vivo),203,57,257625,-32459,1656778,48343607,,br
+97,-5,Felipe e Rodrigo - Caos De AlguÃ©m (Ao Vivo),215,57,254715,-41195,1659574,45685267,,br
+98,-4,1Kilo - Deixe Me Ir - AcÃºstico,1494,1,253782,-36873,2260137,265270674,,br
+99,-1,O Rappa - Anjos (Pra quem tem fÃ©),350,34,244925,-36637,2072392,77128530,,br
+100,+10,"PEDRO SAMPAIO - JETSKI (w/ MC Meno K, Melody)",346,1,241036,-21282,1544111,185150373,,br
+101,+15,"Mari Fernandez - Saudade do Carai (w/ Grelo, Natanzinho Lima)",374,11,239238,-14253,1406050,127874536,,br
+102,+3,"Rafa e Junior - Ama Um Maloqueiro (w/ Hugo & Guilherme, DJ Ari SL)",552,3,239123,-28174,1505178,274749008,,br
+103,-4,"dj andreoli - Menos Foco Mais Ansiedade 2 (w/ Mc JacareÌ, MC Ryan SP, Mc Iguinho Ct, Mc IG, Mc Lele JP, Oldilla, MC LUUKY, MC Menor da VG, ZANOLINI)",80,30,236765,-44692,1909377,26100932,,br
+104,-3,Murilo Huff - +18 - Ao Vivo (w/ LUDMILLA),3,99,236209,-38382,771308,771308,,br
+105,-1,Mari Fernandez - Farra Ã Comigo (w/ Eduardinho dos Teclados),21,75,236171,-33908,1648065,5191066,,br
+106,=,Diego & Victor Hugo - Entregador de Flor - Ao Vivo em BrasÃ­lia,813,4,234664,-32466,1674502,284644110,,br
+107,+4,Diggo - Fogo e Gasolina / Fala Baixinho,36,106,234537,-27196,1425548,7255922,,br
+108,-6,Felipe e Rodrigo - Gosta De Rua (Ao Vivo),119,48,230788,-40543,1569376,25617987,,br
+109,+4,Simaria - TÃ´ Bem - Ao Vivo,13,109,229701,-26998,1244022,2734247,,br
+110,-3,ZÃ© Neto & Cristiano - Barulho Do Foguete - Ao Vivo,783,2,228134,-38128,1602309,346081753,,br
+111,-8,Danilo e Davi - Boneco de Pano - Ao Vivo,24,77,228065,-42353,1671629,6109465,,br
+112,-4,Xand AviÃ£o - A Mais Amada Do Brasil (w/ LÃ©o Foguete),30,43,227884,-38274,1753752,8871592,,br
+113,+6,Preta Gil - Sinais de fogo,206,46,227485,-23978,1886727,48284822,,br
+114,-5,"Dj GM - Set Dj Gm 6.0 (w/ Mc Paiva ZS, Triz, MC Paulin da Capital, Mc Lipi, Mc Lele JP, MC Ryan SP, Gabb MC, Mc Daniel, MC Cebezinho, MC GH do 7, MC Marks, GREGO, Mc NegÃ£o Original)",306,35,226445,-36366,1845392,70498028,,br
+115,-3,JoÃ£o Gustavo e Murilo - Marca de Batom (w/ Israel & Rodolffo),3,112,224254,-35279,702685,702685,,br
+116,+1,"Kaique e Felipe - Exagerada - Ao Vivo (w/ Israel & Rodolffo, Filtr Music Brasil)",13,101,222099,-29979,1426687,2899345,,br
+117,+6,Diego & Arnaldo - Vai Cair Ãgua - Ao Vivo (w/ ZÃ© Neto & Cristiano),362,20,221593,-19316,1336989,120916942,,br
+118,+49,Henrique & Diego - SuÃ­te 14 - Ao Vivo (w/ MC GuimÃª),1077,8,220723,+18320,1308282,85763261,,br
+119,+3,"Sorriso Maroto - NÃ£o MereÃ§o Ser Amante - Ao Vivo (w/ LUDMILLA, Kamisa 10)",91,62,218499,-23615,657536,20034748,,br
+120,+4,"DJ Japa NK - SET DO JAPA NK 2.0 (w/ MC Ryan SP, MC Meno K, Mc IG, MC LUUKY, Mc JacareÌ, Mc Rodrigo do CN, MC GH do 7, Mc Lele JP, MC Jvila, Oruam)",374,4,216172,-24543,1511176,175679246,,br
+121,-3,Cristiano AraÃºjo - Caso Indefinido - Ao Vivo,314,80,216085,-35841,1577556,59418973,,br
+122,+5,MarÃ­lia MendonÃ§a - Troca de CalÃ§ada,807,7,215044,-23388,1447638,189238865,,br
+123,+12,BTS - SWIM,255,1,214026,-17464,1716168,120005995,,br
+124,+12,"Grupo Menos Ã Mais - Pot-Pourri: Melhor Eu Ir / Ligando Os Fatos / Sonho de Amor / Deixa Eu Te Querer - Ao Vivo (w/ Di PropÃ³sito, Vou Zuar)",1267,24,213978,-17410,821102,228847794,,br
+125,-10,Lauana Prado - Trem Lindo - Ao Vivo,16,105,213946,-40523,1520320,3521522,,br
+126,-12,Murilo Huff - Dois Enganados (w/ MarÃ­lia MendonÃ§a),382,19,212687,-42747,1755057,131529203,,br
+127,-1,Baco Exu do Blues - Mon Amour (w/ Marina Sena),23,46,211493,-28014,1758168,6357803,,br
+128,-7,Murilo Huff - Deixa Eu - Ao Vivo,472,4,211487,-35817,1429262,262242997,,br
+129,+1,Emmanuel Cortes - Amor,36,57,209564,-27692,1740329,9207271,,br
+130,+2,LÃ©o Foguete - Ãltima Noite,680,4,207876,-25482,1432820,250714174,,br
+131,-3,Jorge & Mateus - Pra Sempre Com VocÃª - Ao Vivo,1062,30,206197,-32031,1618503,137608937,,br
+132,-12,"Julliany Souza - AH, JESUS / CORAÃÃO IGUAL AO TEU",192,12,205799,-42429,1895057,66114582,,br
+133,-2,Simone Mendes - CÃª Perdeu (Igual Eu) - Ao Vivo,38,70,203792,-30533,814687,8237783,,br
+134,+8,Hungria - Amor e FÃ© - AcÃºstico,518,17,202426,-22450,1013075,112493306,,br
+135,-10,LÃ©o Foguete - Alguns Defeitos (w/ Panda),126,16,202118,-37425,1502570,37045955,,br
+136,+4,"Delacruz - Poesia AcÃºstica #2: Sobre NÃ³s (w/ Maria, Ducon, Luiz Lins, Diomedes Chinaski, BK, KayuÃ¡, Pineapple StormTv)",426,46,201695,-25214,1630308,84010267,,br
+137,+14,Netto Brito - Quase Foi - Ao Vivo (w/ Kamisa 10),2,137,201234,-14705,417173,417173,,br
+138,+8,MarÃ­lia MendonÃ§a - O Que Falta Em VocÃª Sou Eu - Ao Vivo,413,50,201154,-21602,1436340,34212054,,br
+139,+4,Ferrugem - Apaguei Pra Todos - Ao Vivo (w/ Sorriso Maroto),941,13,200968,-23191,790774,313116490,,br
+140,+13,Grupo Menos Ã Mais - Lapada Dela - Ao Vivo (w/ Matheus Fernandes),1232,3,200847,-13410,760868,490778588,,br
+141,-2,Matheus & Kauan - IlusÃ£o De Ãtica - Ao Vivo (w/ Ana Castela),672,10,199177,-28827,1221354,284867083,,br
+142,-13,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",13,45,198808,-39267,2011266,3488379,,br
+143,+13,Wesley SafadÃ£o - Mentira Estampada (w/ Natanzinho Lima),600,6,198024,-13697,409745,187858001,,br
+144,+4,Clayton & RomÃ¡rio - Se Eu Te Perdoar - Ao Vivo (w/ ZÃ© Felipe),308,4,197711,-23629,1142304,125353757,,br
+145,-8,Matheus & Kauan - CoraÃ§Ã£o De PlantÃ£o - Ao Vivo,8,137,197411,-31887,998729,1612991,,br
+146,-12,"DJ JZ - MTG Pra Ficar Legal (w/ Mc Fael Halls, Mc Menor Thalis)",192,20,197371,-34223,1578577,57823867,,br
+147,-6,"Nuzio Medeiros - Finja Que Nem Me Viu (w/ Henry Freitas, Kadu Martins, AUGEBOYS)",15,123,197037,-28982,1313589,2960328,,br
+148,-4,Henrique & Juliano - Logo Logo (Ao Vivo),188,90,196567,-27539,784627,37260797,,br
+149,-11,ZÃ© Neto & Cristiano - Oi Balde - Ao Vivo,614,3,195643,-32905,1054649,288903867,,br
+150,+26,Eric Land - Pilantra e Meio (w/ Natanzinho Lima),419,1,195323,-409,391055,142417651,,br
+151,+27,ZezÃ© Di Camargo & Luciano - Sem Medo de Ser Feliz,231,58,195287,+1238,389336,48135920,,br
+152,-19,Henrique & Juliano - Amigo Da Minha Saudade (Ao Vivo),160,98,193780,-38833,985853,29978948,,br
+153,-4,Grupo Menos Ã Mais - Pela Ãltima Vez - Ao Vivo (w/ NATTAN),460,2,193383,-27160,605743,257710320,,br
+154,-9,"DJ Gu - Reliquia do 2T (w/ MC Vine7, MC Tuto, MC JoÃ£ozinho VT, Mc Dkziin, MC Fr da Norte)",292,1,191311,-31640,1426579,193366237,,br
+155,+2,Sotam - Foi assim (w/ Rob),346,55,191177,-20336,1608431,75777902,,br
+156,+16,Rey Vaqueiro - Body Splash,120,66,188882,-9838,387602,25799714,,br
+157,-7,DJ Japa NK - Amo Minha Favela (w/ MC Meno K),352,3,188296,-28793,1381595,182580637,,br
+158,-6,Gusttavo Lima - Assunto Que DÃ³i,240,9,187585,-27364,402534,80608872,,br
+159,=,Lywie - nÃ£o sabe se Ã© (w/ Mc Jhey),4,135,187451,-20776,803977,803977,,br
+160,-13,DJ TOPO - POR AÃ (w/ Mc Livinho),136,32,186030,-36087,1234976,35407978,,br
+161,-7,Vanessa Rangel - Palpite,54,88,181256,-32004,1528821,10670838,,br
+162,-7,MatuÃª - A Morte do Autotune,981,23,180658,-32318,1532884,214079936,,br
+163,-1,"MC Cabelinho - Poesia AcÃºstica #6 Era uma Vez (w/ Bob do Contra, Azzy, Filipe Ret, Dudu, XamÃ£, Orochi, Maquiny, Pineapple StormTv)",296,49,180613,-24724,1546420,62200355,,br
+164,+11,MarÃ­lia MendonÃ§a - Como Faz Com Ela - Ao Vivo,701,13,180595,-16980,1314947,74468149,,br
+165,+16,"PEDRO SAMPAIO - SEQUÃNCIA FEITICEIRA (w/ Mc Gw, Mc Jhey, Mc Rodrigo do CN, MC Nito)",414,2,179968,-13641,557144,217446293,,br
+166,+14,Felipe e Rodrigo - Passo No Escuro - Ao Vivo,4,166,178783,-14909,730245,730245,,br
+167,+10,Arapuca Hits - Boa Noite Vida Arrocha - Resenha dos Amigos Vol 2,13,113,178648,-16450,556060,2648952,,br
+168,+1,Mc Lele JP - Toma Gostosona (w/ DJ Guh Mix),356,19,177175,-24040,937227,113149627,,br
+169,-5,BrandÃ£o85 - NOITE PERFEITA,132,64,175146,-27981,1461537,26706672,,br
+170,-10,Lu & Rayane - Se For Chorar Manda Ãudio (w/ Felipe e Rodrigo),35,92,174935,-32630,1082329,7655109,,br
+171,-5,Matheus & Kauan - Quarta Cadeira - Ao Vivo (w/ Jorge & Mateus),1095,9,174837,-27812,1290046,242538877,,br
+172,-14,Veigh - Talvez vocÃª precise de mim (w/ Supernova Ent),499,12,174794,-34513,1384832,156080482,,br
+173,-12,"Aaron Modesto - Pra NÃ£o Esquecer De Mim (w/ Mc Magal, MC Meno K, DJ Glenner)",231,6,172896,-34192,1465013,99368845,,br
+174,-1,JoÃ£o Gustavo e Murilo - Olhares Imprecisos,16,119,172450,-25884,370784,3246806,,br
+175,-12,Matheus & Kauan - Admita - Ao Vivo (w/ Lauana Prado),310,35,172048,-31222,1086553,83157948,,br
+176,-11,Charlie Brown Jr. - SÃ³ os Loucos Sabem,716,74,171940,-30983,1327437,109521309,,br
+177,+7,Natiruts - Tudo Vai Dar Certo (w/ Amani Kush),186,69,171800,-19002,1324637,37502063,,br
+178,-8,ZÃ© Vaqueiro - Mini Eu - Ao Vivo em BelÃ©m,3,140,170224,-30869,593744,593744,,br
+179,-8,"DJ Japa NK - Gauchinha (w/ MC Meno K, MC Ryan SP, Mc Brinquedo, MC LUUKY)",337,3,169426,-31157,1106245,150370371,,br
+180,-1,ZÃ© Vaqueiro - Melatonina - Ao Vivo em BelÃ©m (w/ Wesley SafadÃ£o),2,179,169012,-24788,362812,362812,,br
+181,+1,"Panda - Oxe - Ao Vivo (w/ Humberto & Ronaldo, MJ Records)",30,72,168070,-24683,360823,6898710,,br
+182,+4,JotavÃª - Quero Ã© DistÃ¢ncia - Ao Vivo,8,145,167951,-22252,522876,1506780,,br
+183,-15,Guilherme & Benuto - Quarto 67 - Ao Vivo (w/ Luan Santana),291,38,167913,-33880,558666,77794341,,br
+184,+3,Luan Santana - AMÃM - Ao Vivo,9,82,166472,-23381,356325,1856800,,br
+185,=,Henrique & Juliano - Traumatizei (Ao Vivo Em BrasÃ­lia),43,133,166296,-24472,726725,7753118,,br
+186,RE,Netto Brito - A Cena (w/ Pablo),30,83,165993,,165993,6200730,,br
+187,-4,Guns N' Roses - Sweet Child O' Mine,662,80,165601,-26703,1329364,120326398,,br
+188,=,MC Tuto - Faz Parte De Mim (w/ DJ Oreia),193,8,164860,-23382,533895,57774794,,br
+189,RE,Natanzinho Lima - Sonho de Amor - Ao Vivo,342,36,164741,,164741,80148528,,br
+190,=,"Mc Livinho - Se Saudade Sentir (Se Prepara 3) (w/ Mc Pedrinho, Perera DJ, DJ JB Mix)",226,5,164234,-22806,874984,84558615,,br
+191,+1,Bison e Comassetto - MundÃ£o Moderno,178,54,163843,-21858,349544,41208520,,br
+192,+1,The Police - Every Breath You Take,867,76,163605,-21438,1271566,155660002,,br
+193,-2,JoÃ£o Gustavo e Murilo - LenÃ§ol Dobrado (w/ Analaga),894,2,163196,-22726,517104,219874452,,br
+194,RE,"LUDMILLA - Bi Festinha (w/ HITMAKER, Puterrier)",2,160,162999,,162999,378208,,br
+195,NEW,Brenno & Matheus - Pisquei,1,195,162206,,162206,162206,,br
+196,RE,Natanzinho Lima - Um Beijo por Minuto (25 MilhÃµes) - Ao Vivo,42,104,161080,,161080,7802273,,br
+197,+2,"Manzzy - Moreninha Tropical (w/ MC GP, $CAM)",5,169,160981,-21043,511248,866014,,br
+198,-3,Clayton & RomÃ¡rio - NÃ£o Namora - Ao Vivo (w/ ZÃ© Neto & Cristiano),257,17,160822,-22922,856081,79358658,,br
+199,-1,"2ZDinizz - Te Encontrar na Lapa (w/ Camila Zasoul, HHR)",160,71,160103,-22889,1361448,30367298,,br
+200,-3,LÃ©o Foguete - CÃ³pia Proibida,682,1,158856,-24191,860881,272451038,,br
