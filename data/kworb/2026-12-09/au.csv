@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,+3,Jamie Miller - Babydoll,70,1,187306,+2921,1305459,9888164,,au
+2,+6,Ashe - Stop The Wedding!,102,1,186105,+15620,1218128,13048582,,au
+3,=,Olivia Dean - Man I Need,480,1,180386,-8711,1332028,126325495,,au
+4,-2,Ella Langley - Choosin' Texas,376,1,178118,-13170,1373070,61168575,,au
+5,=,Sam Fender - Rein Me In (w/ Olivia Dean),455,2,175869,-1069,1259181,67843990,,au
+6,+1,Tate McRae - Housewife,53,1,175767,+112,1213823,12736732,,au
+7,+2,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",53,1,154255,+5354,1135139,5255751,,au
+8,-7,Mariah Carey - All I Want for Christmas Is You,517,1,151459,-44682,1236404,73140982,,au
+9,-3,Wham! - Last Christmas,442,1,138150,-37834,1091360,57411590,,au
+10,+4,The Killers - Mr. Brightside,4231,4,117999,-3992,881146,260461069,,au
+11,+4,STELLA LEFTY - Boston,244,4,115970,-4862,857412,26944507,,au
+12,-2,Bobby Helms - Jingle Bell Rock,261,4,111976,-30984,857072,33607704,,au
+13,+3,ADÃLA - Nicole Kidman,93,1,111487,-352,807870,14043656,,au
+14,-3,Ariana Grande - Santa Tell Me,381,3,108773,-31600,868014,43274171,,au
+15,+3,Olivia Rodrigo - stupid song,180,1,107806,+70,760434,24573250,,au
+16,-4,Brenda Lee - Rockin' Around The Christmas Tree,285,2,105399,-34672,847060,40349820,,au
+17,+5,Olivia Rodrigo - the cure,200,1,101629,+1475,709899,25952958,,au
+18,-5,Kelly Clarkson - Underneath the Tree,217,6,101608,-31610,797164,24038095,,au
+19,=,Olivia Dean - So Easy (To Fall In Love),438,2,100470,-4612,730445,69820098,,au
+20,+6,sombr - 12 to 12,501,3,100237,+2214,719529,71495653,,au
+21,+2,sombr - Homewrecker,305,3,98517,-268,719090,37533685,,au
+22,-2,Fleetwood Mac - Dreams - 2001 Remaster,238,10,96456,-6668,724055,25001282,,au
+23,+8,The Goo Goo Dolls - Iris,2134,6,95353,+2183,683085,162706883,,au
+24,+6,sombr - back to friends,632,2,95025,+1503,679891,91121871,,au
+25,+2,Alex Warren - Ordinary,669,1,94550,-3009,694748,117070515,,au
+26,+7,ADÃLA - Ain't In LA,132,8,94293,+6147,639574,12464208,,au
+27,+5,Malcolm Todd - Earrings,255,4,91193,+1338,639290,31397781,,au
+28,+16,Ravyn Lenae - Love Me Not,653,4,88338,+7384,592753,72658265,,au
+29,+5,SIENNA SPIRO - Great Expectation,154,6,87967,+359,624123,14086234,,au
+30,-13,Sia - Snowman,181,9,87211,-24121,663739,20443035,,au
+31,+4,TLC - No Scrubs,1835,8,86535,-553,640385,76590586,,au
+32,+9,Temper City - Self Aware,233,10,86448,+3192,604631,22955564,,au
+33,+7,Harry Styles - Coming Up Roses,72,12,84545,+617,657910,5773382,,au
+34,+14,P!nk - Just Give Me a Reason (w/ Nate Ruess),136,11,84427,+5196,585848,10666622,,au
+35,+10,sombr - My Body Isn't Ready,154,13,84227,+3457,589651,11190497,,au
+36,=,Olivia Dean - Nice To Each Other,550,5,83292,-3277,603585,66473543,,au
+37,+2,Disco Lines - No Broke Boys (w/ Tinashe),548,2,83209,-1935,622355,86446713,,au
+38,+11,Harry Styles - Sign of the Times,484,9,82285,+3551,617778,29664068,,au
+39,+4,Kings of Leon - Sex on Fire,2153,11,82050,-39,596232,127663881,,au
+40,-16,Michael BublÃ© - Holly Jolly Christmas,303,6,81984,-16716,567548,28320666,,au
+41,+9,Djo - End of Beginning,892,2,77747,+231,562346,101313875,,au
+42,=,Zara Larsson - Lush Life,1134,4,76930,-5717,580231,67200587,,au
+43,+17,Noah Kahan - Willing and Able,219,21,76870,+5933,527701,14067286,,au
+44,-23,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,385,1,76701,-25019,606050,44019520,,au
+45,+2,Harry Styles - American Girls,233,2,75486,-4674,634200,20005847,,au
+46,+11,Kings of Leon - Wait for Me,97,21,75141,+2768,520405,6918540,,au
+47,+4,Whiskey Myers - Broken Window Serenade,225,22,74865,-2017,541149,15776533,,au
+48,+10,Noah Kahan - Orbiter,212,22,74404,+2140,518645,14983235,,au
+49,+3,Benson Boone - Beautiful Things,1054,1,73307,-3500,548304,167454729,,au
+50,+17,"Don Toliver - VOGUE (w/ Tame Impala, FKA twigs)",4,50,72841,+5428,277719,277719,,au
+51,-5,Zara Larsson - Midnight Sun,335,13,72573,-7892,572513,23791253,,au
+52,-27,Andy Williams - It's the Most Wonderful Time of the Year,278,6,72218,-26344,567629,27443360,,au
+53,-24,The Ronettes - Sleigh Ride,244,6,71782,-24237,539744,24365248,,au
+54,+9,Tame Impala - Loser,134,4,71247,+1475,509729,12923243,,au
+55,+4,Bella Kay - iloveitiloveitiloveit,304,1,71105,-367,519405,42274270,,au
+56,+5,Vance Joy - Riptide,4421,9,70450,-478,507429,232608533,,au
+57,+5,Dominic Fike - Babydoll,785,4,70061,+40,502123,67189190,,au
+58,-5,Justin Bieber - DAISIES,515,1,69863,-4550,504741,66442292,,au
+59,-22,Justin Bieber - Mistletoe,274,11,68999,-17466,518119,23693113,,au
+60,-32,Dean Martin - Let It Snow! Let It Snow! Let It Snow!,172,6,68869,-27435,554932,19109231,,au
+61,+4,Zach Bryan - Lies (w/ Lana Del Rey),53,7,68822,+532,464194,4812317,,au
+62,-7,Ella Langley - Be Her,248,37,68299,-5409,519955,18890726,,au
+63,+5,Dave - Raindance (w/ Tems),405,4,67312,+125,510001,45342782,,au
+64,+2,Justin Bieber - Beauty And A Beat (w/ Nicki Minaj),320,2,65799,-2177,497201,28784164,,au
+65,-1,Michael Jackson - Billie Jean,514,3,64006,-4868,482019,40048328,,au
+66,+9,Cameron Whitcomb - Kingdom of Fear,188,61,63273,+845,443844,10651371,,au
+67,+12,Foo Fighters - Everlong,973,31,62599,+2288,447871,48292717,,au
+68,+4,Zach Bryan - I Remember Everything (w/ Kacey Musgraves),1201,4,62400,-2319,455651,135895631,,au
+69,+7,Noah Kahan - Stick Season,1157,1,62311,+159,450081,135337832,,au
+70,+13,Miguel - Sure Thing,938,11,62141,+2372,443235,59833221,,au
+71,+3,Zach Bryan - Something in the Orange,1640,5,62035,-1075,455862,162880628,,au
+72,+16,The Neighbourhood - Sweater Weather,2218,20,61959,+4234,420717,136177980,,au
+73,+23,Kings of Leon - Use Somebody,769,40,61783,+5026,420022,43801960,,au
+74,-1,Taylor Swift - The Fate of Ophelia,431,1,61703,-1882,457577,66608357,,au
+75,-37,JosÃ© Feliciano - Feliz Navidad,171,8,61557,-24566,503940,17452819,,au
+76,+11,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1712,28,60775,+2615,328906,94658999,,au
+77,+21,Train - Drops of Jupiter,911,37,60736,+4689,415001,51538832,,au
+78,+13,Katy Perry - The One That Got Away,236,41,60479,+2992,418812,16074246,,au
+79,+7,sombr - undressed,625,2,59955,+1521,432277,77252156,,au
+80,+22,Gigi Perez - Sailor Song,859,4,59896,+4378,397789,89038066,,au
+81,+12,Noah Kahan - Draw You Out (w/ The Hunger Games),35,13,59391,+1992,418407,2166157,,au
+82,+8,Alyssa Grace - bloodstream,186,17,59381,+1863,413295,14649106,,au
+83,+30,Nickelback - How You Remind Me,989,43,59136,+4872,416179,58247950,,au
+84,-7,Ella Langley - weren't for the wind,385,45,59098,-2127,436662,23724283,,au
+85,+35,FINNEAS - My Moon My Man,9,85,58369,+5301,360732,455441,,au
+86,+8,AC/DC - Thunderstruck,710,31,58203,+999,380893,39282259,,au
+87,-5,Shaboozey - A Bar Song (Tipsy),970,1,58036,-1802,434040,143900187,,au
+88,-8,"HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra NatÃ©)",97,32,57820,-2311,445121,5976299,,au
+89,-8,Taylor Swift - Patient Zero,74,1,57604,-2454,433706,7878503,,au
+90,-12,RAYE - WHERE IS MY HUSBAND!,445,2,57363,-3735,443833,59998612,,au
+91,+17,SIENNA SPIRO - Die On This Hill,354,17,57360,+2606,384607,24387103,,au
+92,+32,Carly Rae Jepsen - Run Away With Me,63,54,57047,+5010,412376,1211538,,au
+93,+8,Billie Eilish - BIRDS OF A FEATHER,936,1,56413,+893,393839,146391931,,au
+94,+16,Olivia Dean - A Couple Minutes,422,19,56070,+1473,387134,31510699,,au
+95,=,Slayyyter - brand new chanel$,20,89,56017,-1042,386424,1020487,,au
+96,+4,Ariana Grande - hate that i made you love me,192,1,56010,+292,408290,20125021,,au
+97,+19,Mac Miller - Cinderella (w/ Ty Dolla $ign),216,12,55762,+2193,388083,18186102,,au
+98,-1,Hozier - Too Sweet,990,1,55584,-480,415382,110000583,,au
+99,-10,Creedence Clearwater Revival - Have You Ever Seen The Rain,1511,39,55571,-2098,410617,88669971,,au
+100,+4,Olivia Dean - The Hardest Part,470,18,55440,+103,396770,35855901,,au
+101,+55,Olivia Rodrigo - deja vu,555,2,55417,+7592,103242,39391190,,au
+102,+5,Red Hot Chili Peppers - Scar Tissue - 2014 Remaster,282,43,55297,+229,392187,17396270,,au
+103,=,Gracie Abrams - Thatâs So True,764,1,55247,-130,383263,99219739,,au
+104,+17,Steve Lacy - nothing,35,90,54649,+1634,366565,1811100,,au
+105,+4,PinkPantheress - Stateside + Zara Larsson (w/ Zara Larsson),339,2,54475,-275,408411,35938153,,au
+106,+9,Teddy Swims - Lose Control,1130,5,54270,+689,395772,142816320,,au
+107,-1,TOTO - Africa,2678,32,54069,-1092,398495,117099444,,au
+108,-3,The Police - Every Breath You Take,1025,14,54059,-1270,393258,63630586,,au
+109,+9,Oasis - Wonderwall - Remastered,2579,19,53970,+718,388918,93756690,,au
+110,-56,John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono),152,6,53829,-20126,356919,15886266,,au
+111,-12,Fleetwood Mac - Everywhere,255,56,53627,-2389,396277,14403400,,au
+112,-20,Lola Young - Messy,628,1,53244,-4186,404267,66533467,,au
+113,+66,Red Hot Chili Peppers - Can't Stop - 2014 Remaster,278,45,53176,+7338,346714,15857761,,au
+114,-58,Darlene Love - Christmas (Baby Please Come Home),79,17,53045,-20229,438277,7897501,,au
+115,+4,Olivia Rodrigo - drop dead,235,1,52946,-260,387468,23109046,,au
+116,+6,Buffalo Traffic Jam - Fool's Gold,100,96,52932,+20,374320,5044674,,au
+117,+31,Chrystal - The Days - NOTION Remix (w/ NOTION),727,4,52844,+4341,368477,69936352,,au
+118,-4,Bruce Springsteen - I'm on Fire,430,56,52250,-1949,384987,23644299,,au
+119,-34,"HUNTR/X - Golden (w/ EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast)",534,1,52203,-7084,401063,85216943,,au
+120,+8,Drake - Janice STFU,190,3,51974,+1175,316356,17575954,,au
+121,+9,Lady Gaga - Die With A Smile (w/ Bruno Mars),839,2,51890,+1491,360180,104085417,,au
+122,+16,Wheatus - Teenage Dirtbag,580,52,51869,+2380,366492,30597208,,au
+123,+26,Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI),14,78,51709,+3229,373350,746430,,au
+124,+26,Tate McRae - Sports car,573,3,51656,+3319,377061,53076435,,au
+125,+4,Radiohead - Creep,623,55,51387,+935,368210,35638821,,au
+126,+6,"Drake - One Dance (w/ Wizkid, Kyla)",2547,1,51378,+1044,357500,140889711,,au
+127,RE,RAYE - Escapism. (w/ 070 Shake),420,3,51372,,51372,36675140,,au
+128,+23,Nirvana - Smells Like Teen Spirit - Remastered,1252,71,50550,+2228,350229,57378650,,au
+129,+30,Season 25 - Shotta's.,38,68,50518,+2838,361158,2024574,,au
+130,-7,Michael Jackson - Beat It,232,7,50500,-2086,374520,21196258,,au
+131,+30,Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI),14,28,50478,+3141,393835,899230,,au
+132,+4,Florence + The Machine - Dog Days Are Over,619,50,50308,+481,366859,30868733,,au
+133,-8,Journey - Don't Stop Believin' (2022 Remaster),966,24,49868,-2095,385453,65905962,,au
+134,RE,Dexter and The Moonrocks - Freakinâ Out,224,37,49803,,244567,13980370,,au
+135,+31,Metallica - Enter Sandman - Remastered 2021,616,26,49641,+2918,350631,36158420,,au
+136,-67,Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999,17,34,49588,-17521,285230,683749,,au
+137,+30,F3miii - NOBLE,242,16,49524,+2929,348941,17794873,,au
+138,+36,Nelly Furtado - Promiscuous (w/ Timbaland),1774,47,49480,+3305,356482,84100634,,au
+139,+36,Dominic Fike - White Keys,308,8,49466,+3390,253834,27669329,,au
+140,+25,Bruno Mars - I Just Might,324,7,49179,+2418,256287,26966218,,au
+141,+4,Fleetwood Mac - The Chain - 2001 Remaster,238,52,49112,+472,356703,14226498,,au
+142,+43,J. Cole - No Role Modelz,2634,20,49084,+3589,372461,117223015,,au
+143,-10,Zach Bryan - Pink Skies,914,11,49051,-1211,352091,77053089,,au
+144,RE,The Chainsmokers - Closer (w/ Halsey),2188,1,49048,,287157,108796267,,au
+145,RE,French Montana - Unforgettable (w/ Swae Lee),1161,2,49040,,290644,69251352,,au
+146,-2,Kings of Leon - Pyro,53,100,48966,+308,347464,2575844,,au
+147,+46,The Outfield - Your Love,121,80,48901,+4071,93731,6342646,,au
+148,+49,Evanescence - Bring Me To Life,453,78,48887,+4281,290572,23135887,,au
+149,-15,Olivia Dean - Baby Steps,413,14,48763,-1463,263380,32223282,,au
+150,-13,Harry Styles - As It Was,1301,1,48703,-989,405899,140425681,,au
+151,RE,The Fray - How to Save a Life,490,50,48691,,140641,26738184,,au
+152,-82,"Kelly Clarkson - Santa, Canât You Hear Me (w/ Ariana Grande)",69,28,48637,-17412,275550,6559631,,au
+153,=,Sam Barber - Indigo (w/ Avery Anna),450,18,48514,+385,348008,35323766,,au
+154,+17,Bruno Mars - Locked out of Heaven,861,4,48389,+1951,353779,40606895,,au
+155,-29,Crowded House - Don't Dream It's Over,824,10,48340,-2966,359690,57836872,,au
+156,RE,Hozier - Take Me To Church,2927,2,48293,,190439,128684974,,au
+157,+39,Gorillaz - Feel Good Inc,1005,42,48202,+3573,287364,52330914,,au
+158,+20,Teddy Swims - Mr. Know It All,92,88,47943,+2062,335880,4618040,,au
+159,-24,Myles Smith - Stargazing,899,10,47694,-2162,354460,84004194,,au
+160,-6,Guns N' Roses - Sweet Child O' Mine,397,90,47681,-439,347593,17706790,,au
+161,+34,The Temper Trap - Sweet Disposition,948,23,47513,+2859,235099,47125199,,au
+162,-19,Morgan Wallen - Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI),26,75,47340,-1445,339341,1306423,,au
+163,RE,Coldplay - Viva La Vida,1461,16,47279,,287832,86380723,,au
+164,+5,The Cranberries - Zombie - 2025 Remastered,98,60,47218,+665,343014,5034652,,au
+165,-18,Mazzy Star - Fade Into You,439,72,47125,-1513,340209,22296787,,au
+166,+6,Bruce Springsteen - Dancing In the Dark,771,51,46997,+621,339630,42171807,,au
+167,-40,Post Malone - I Had Some Help (Feat. Morgan Wallen) (w/ Morgan Wallen),940,1,46639,-4204,357657,121566047,,au
+168,RE,Dua Lipa - Training Season,201,18,46572,,140142,15394440,,au
+169,+15,Snow Patrol - Chasing Cars,473,115,46457,+878,238487,14379930,,au
+170,RE,3 Doors Down - Kryptonite,145,51,46405,,243557,7222109,,au
+171,RE,Thekidszn - IMPULSIVE,15,138,46345,,235476,693454,,au
+172,RE,"Fred again.. - Victory Lap (w/ Skepta, PlaqueBoyMax)",471,2,46318,,197481,41832634,,au
+173,RE,Tate McRae - Just Keep Watching (From F1Â® The Movie) (w/ F1 The Album),475,4,46308,,239848,41237597,,au
+174,-17,Mac Miller - The Spins (w/ Empire Of The Sun),198,93,46268,-1516,240489,10708757,,au
+175,RE,Black Eyed Peas - Meet Me Halfway,253,85,46213,,284479,13384229,,au
+176,+10,Tame Impala - Dracula,370,20,46172,+834,245406,28481725,,au
+177,-46,Chappell Roan - Pink Pony Club,847,2,46153,-4245,358471,77548322,,au
+178,-15,Harry Styles - Adore You,815,5,46143,-768,398887,57314529,,au
+179,-21,Olivia Dean - Ok Love You Bye,437,26,46095,-1633,252173,29519189,,au
+180,-20,Harry Styles - Watermelon Sugar,1663,3,46073,-1369,396181,117414829,,au
+181,+17,SIENNA SPIRO - Material Lover - from The Devil Wears Prada 2 Original Motion Picture,150,39,46064,+1563,139245,9749093,,au
+182,-5,Dire Straits - Money For Nothing - Remastered 1996,16,104,46060,+155,349097,789498,,au
+183,=,Rihanna - We Found Love (w/ Calvin Harris),813,15,46034,+372,346724,39720315,,au
+184,-20,Noah Kahan - The Great Divide,181,10,46028,-781,254115,12674029,,au
+185,RE,Steve Lacy - oh yeah?,121,10,45912,,137378,8528855,,au
+186,-16,Empire Of The Sun - Walking On A Dream,1535,42,45840,-648,338098,77021595,,au
+187,-35,Chris Stapleton - Tennessee Whiskey,1258,57,45817,-2485,343876,70311866,,au
+188,-117,Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011,95,18,45812,-19023,276552,9521518,,au
+189,-8,Tame Impala - The Less I Know The Better,2125,6,45563,-233,330581,83545415,,au
+190,-14,Dire Straits - Sultans Of Swing,607,66,45551,-404,331560,32339445,,au
+191,RE,Calvin Harris - Outside (w/ Ellie Goulding),558,2,45267,,138966,15404485,,au
+192,-24,The Cranberries - Linger - Remastered 2026,92,70,45192,-1377,233052,4780867,,au
+193,RE,Mark Ronson - Valerie (w/ Amy Winehouse),403,73,45128,,279067,21222511,,au
+194,-52,Tracy Chapman - Fast Car,362,56,44948,-4101,341793,15400110,,au
+195,-33,Harry Styles - Aperture,102,1,44902,-2385,398799,10862566,,au
+196,RE,Kendrick Lamar - All The Stars (w/ SZA),1802,2,44869,,185141,128248784,,au
+197,-15,Kylie Minogue - Can't Get You out of My Head,19,37,44800,-869,90469,908970,,au
+198,RE,Red Hot Chili Peppers - Californication - 2014 Remaster,157,92,44781,,188496,7864931,,au
+199,=,Calvin Harris - Feel So Close,387,10,44681,+197,328626,18217956,,au
+200,-8,Alex Warren - FEVER DREAM,240,17,44602,-228,190255,17745767,,au
