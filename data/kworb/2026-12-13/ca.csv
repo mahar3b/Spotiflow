@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,+1,Mariah Carey - All I Want for Christmas Is You,658,1,271330,+33238,1874653,102396686,,ca
+2,-1,Wham! - Last Christmas,602,1,268610,+25414,1851343,83348920,,ca
+3,=,Brenda Lee - Rockin' Around The Christmas Tree,553,1,247051,+29509,1722770,90863825,,ca
+4,=,Bobby Helms - Jingle Bell Rock,519,1,239577,+29543,1619485,78490421,,ca
+5,=,Ariana Grande - Santa Tell Me,594,4,191757,+22733,1300165,65309019,,ca
+6,=,Kelly Clarkson - Underneath the Tree,423,5,191033,+22048,1360679,51589155,,ca
+7,=,Andy Williams - It's the Most Wonderful Time of the Year,535,3,183591,+18981,1333299,67285946,,ca
+8,+1,The Ronettes - Sleigh Ride,376,7,177432,+18963,1262836,45075947,,ca
+9,-1,Sia - Snowman,349,8,175406,+10997,1207734,38632218,,ca
+10,+2,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,606,1,166925,+18718,1169767,69468795,,ca
+11,=,Dean Martin - Let It Snow! Let It Snow! Let It Snow!,388,5,165610,+16902,1188948,50762442,,ca
+12,+4,JosÃ© Feliciano - Feliz Navidad,416,7,161612,+21963,1099494,46342981,,ca
+13,-3,Ella Langley - Choosin' Texas,420,1,160416,+3007,1133609,74567532,,ca
+14,-1,Michael BublÃ© - Holly Jolly Christmas,524,5,157363,+10334,1137574,53876943,,ca
+15,+3,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",54,1,154860,+15953,980338,5567333,,ca
+16,-2,Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999,63,13,153114,+11648,1098064,3036233,,ca
+17,+3,Darlene Love - Christmas (Baby Please Come Home),299,14,148417,+13030,1069509,30547069,,ca
+18,+3,Justin Bieber - Mistletoe,530,9,142075,+14286,971423,51937468,,ca
+19,-4,Tate McRae - Housewife,57,1,141922,+1323,989933,11553742,,ca
+20,-1,Ashe - Stop The Wedding!,97,3,139590,+959,902299,9881509,,ca
+21,-4,"Don Toliver - VOGUE (w/ Tame Impala, FKA twigs)",8,6,138264,-1003,947741,1130042,,ca
+22,=,John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono),252,18,121616,+13334,856901,26905908,,ca
+23,+5,"Perry Como - It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",374,15,119776,+18161,826517,35225845,,ca
+24,=,Chuck Berry - Run Rudolph Run - Single Version,365,8,119552,+13972,780502,31782025,,ca
+25,-2,Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011,244,18,114108,+7497,831656,26663881,,ca
+26,+5,Eagles - Please Come Home for Christmas - Eagles 2013 Remaster,215,17,112419,+13373,757550,20858913,,ca
+27,+5,"Kelly Clarkson - Santa, Canât You Hear Me (w/ Ariana Grande)",149,27,106388,+8576,722166,13921315,,ca
+28,-3,Jamie Miller - Babydoll,72,8,105997,+2020,711026,5846103,,ca
+29,NEW,"Justice - My Only Vice (w/ The Weeknd, Grand Theft Auto VI)",1,29,104537,,104537,104537,,ca
+30,+8,Elvis Presley - Blue Christmas,404,5,104203,+12318,731395,34520952,,ca
+31,-5,The Killers - Mr. Brightside,2346,5,102425,-266,709349,137123265,,ca
+32,-5,Drake - Janice STFU,211,1,100679,-1287,715433,36976802,,ca
+33,+29,Elton John - Step Into Christmas,232,21,99859,+26554,559874,18157220,,ca
+34,-5,Olivia Rodrigo - the cure,204,3,98696,-2545,700948,23336981,,ca
+35,-5,Olivia Rodrigo - stupid song,183,1,97339,-2949,693477,21802988,,ca
+36,+5,"Bing Crosby - White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",104,17,96297,+9480,677836,12446516,,ca
+37,+9,Frank Sinatra - Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet),432,6,94737,+12667,659800,38928975,,ca
+38,+2,Mykola Dmytrovych Leontovych - Carol of the Bells (w/ John Williams),293,19,94021,+6654,710730,23303447,,ca
+39,-6,sombr - back to friends,636,3,93218,-435,598766,75219609,,ca
+40,+4,Nat King Cole - Deck The Hall - Remastered 1999,24,21,92786,+8282,704534,1671586,,ca
+41,-7,ADÃLA - Nicole Kidman,99,1,92114,-1138,636962,12702934,,ca
+42,+6,Bing Crosby - Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters),91,23,92078,+11148,621364,9181367,,ca
+43,-6,STELLA LEFTY - Boston,246,2,91602,-763,648780,27266291,,ca
+44,+7,Frank Sinatra - Jingle Bells - Remastered 1999,208,23,91224,+10640,661877,20598984,,ca
+45,-10,The Goo Goo Dolls - Iris,1571,4,91010,-1971,598891,114885684,,ca
+46,+3,Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton),244,30,90531,+9621,599735,19803565,,ca
+47,+3,Burl Ives - A Holly Jolly Christmas - Single Version,382,8,90471,+9669,632025,38970217,,ca
+48,-9,Malcolm Todd - Earrings,289,2,88420,-3374,643769,33010310,,ca
+49,-7,Olivia Dean - Man I Need,479,1,88270,+3067,608166,64668435,,ca
+50,-14,Noah Kahan - Willing and Able,232,13,88220,-4250,627842,17311635,,ca
+51,+3,The Beach Boys - Little Saint Nick - Stereo Version,15,41,87059,+7937,585450,1052042,,ca
+52,-9,Olivia Rodrigo - deja vu,531,2,84393,-405,521233,35080015,,ca
+53,-6,Whiskey Myers - Broken Window Serenade,354,12,83508,+1931,572069,25715481,,ca
+54,+6,Frank Sinatra - Have Yourself A Merry Little Christmas - Remastered,169,25,82825,+7741,599550,15752276,,ca
+55,-10,P!nk - Just Give Me a Reason (w/ Nate Ruess),111,10,82146,-2224,550295,8071471,,ca
+56,+5,Eartha Kitt - Santa Baby (w/ Henri RenÃ© and His Orchestra),20,32,81747,+7513,601241,1384245,,ca
+57,+6,Band Aid - Do They Know It's Christmas? - 1984 Version,367,3,81411,+8278,587510,33516651,,ca
+58,-6,Temper City - Self Aware,250,6,80290,-104,529150,22861313,,ca
+59,+36,"Bruce Springsteen - Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",241,21,80128,+16962,503880,18292079,,ca
+60,-7,ADÃLA - Ain't In LA,137,6,79520,+238,534449,11519828,,ca
+61,+17,Jonas Brothers - Like It's Christmas,193,32,79340,+8794,514666,13908495,,ca
+62,+11,Vince Guaraldi Trio - Christmas Time Is Here - Vocal / Remastered 2026,17,43,79087,+8016,553801,1116768,,ca
+63,-8,The Neighbourhood - Sweater Weather,2262,13,78461,-633,530140,148972581,,ca
+64,+10,Ed Sheeran - Merry Christmas (w/ Elton John),160,31,78146,+7301,529112,14146156,,ca
+65,-8,Alex Warren - Ordinary,673,1,77668,+186,541685,104670928,,ca
+66,-10,Djo - End of Beginning,905,1,77468,-198,495781,88852525,,ca
+67,-8,Ella Langley - Be Her,302,4,76729,+1078,511001,30336993,,ca
+68,+12,Gene Autry - Here Comes Santa Claus (Right Down Santa Claus Lane),210,32,75563,+6934,542990,15955580,,ca
+69,+8,Pentatonix - Hallelujah,207,35,75050,+4413,541943,14100809,,ca
+70,-4,Laufey - Winter Wonderland,56,30,74549,+2711,563967,5023208,,ca
+71,+18,Burl Ives - Rudolph The Red-Nosed Reindeer,210,27,73425,+8954,505024,16326701,,ca
+72,-14,Steve Lacy - nothing,66,27,73233,-4018,540999,4208086,,ca
+73,+6,Morgan Wallen - Last Thing You Need (from GTAVI: The Album) (w/ Grand Theft Auto VI),86,6,72483,+2862,490887,5901638,,ca
+74,-4,Vance Joy - Riptide,3139,3,72066,+719,459044,140646742,,ca
+75,-10,FINNEAS - My Moon My Man,16,65,71714,-427,442425,912606,,ca
+76,=,sombr - My Body Isn't Ready,117,40,71376,+707,468295,6810983,,ca
+77,+14,Donny Hathaway - This Christmas,152,42,71358,+7289,474002,11407821,,ca
+78,-6,Season 25 - Shotta's.,39,54,71313,+163,440289,2187110,,ca
+79,-8,Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI),18,9,71307,-10,503866,1600728,,ca
+80,+4,Sabrina Carpenter - A Nonsense Christmas,106,26,71284,+4515,511548,10289191,,ca
+81,+1,French Montana - Unforgettable (w/ Swae Lee),1524,1,71241,+3164,317075,93977314,,ca
+82,-7,Ella Langley - weren't for the wind,616,5,71003,+317,465003,45865240,,ca
+83,-14,Cameron Whitcomb - Kingdom of Fear,243,8,70211,-1144,519050,20878918,,ca
+84,+9,Mariah Carey - Christmas (Baby Please Come Home),287,29,70138,+6274,510602,20523369,,ca
+85,-4,Tame Impala - Loser,134,2,68837,+655,453137,12359294,,ca
+86,-19,Dominic Fike - Babydoll,498,1,68575,-3076,499775,50043631,,ca
+87,+15,Olivia Rodrigo - take me home (4 christmas),13,17,67587,+5631,462296,817353,,ca
+88,-5,Fleetwood Mac - Dreams - 2001 Remaster,242,8,67521,+568,479358,21548436,,ca
+89,-21,Noah Kahan - Orbiter,231,16,67436,-3948,513108,17118199,,ca
+90,=,Arctic Monkeys - 505,1322,38,66161,+2069,432415,70747166,,ca
+91,+33,Dean Martin - Silver Bells,132,23,65429,+8611,413564,8461908,,ca
+92,-6,Benson Boone - Beautiful Things,1057,1,65188,+193,429987,161457007,,ca
+93,+5,Justin Bieber - Beauty And A Beat (w/ Nicki Minaj),252,1,64352,+1651,425124,25536132,,ca
+94,+3,Zach Bryan - I Remember Everything (w/ Kacey Musgraves),1204,1,63946,+1016,416960,142727046,,ca
+95,+10,Olivia Dean - So Easy (To Fall In Love),440,5,63763,+2593,408534,42700256,,ca
+96,-32,Ravyn Lenae - Love Me Not,655,5,63358,-8801,518713,61560060,,ca
+97,+26,Shakin' Stevens - Merry Christmas Everyone,134,37,63187,+6267,479949,9140149,,ca
+98,-4,Sam Fender - Rein Me In (w/ Olivia Dean),271,30,63184,-292,436785,17723825,,ca
+99,-7,Mac Miller - Cinderella (w/ Ty Dolla $ign),235,12,62937,-956,446502,18980044,,ca
+100,-15,Don Toliver - MSG (w/ SZA),8,25,62914,-3325,469918,582851,,ca
+101,+13,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1615,28,62227,+3456,368536,85503391,,ca
+102,+5,TLC - No Scrubs,310,19,62073,+1431,454687,17427393,,ca
+103,+23,Taylor Swift - Christmas Tree Farm,190,38,61619,+4886,429326,14130749,,ca
+104,+28,Idina Menzel - Baby It's Cold Outside (duet with Michael BublÃ©) (w/ Michael BublÃ©),196,28,61539,+6417,375666,13490504,,ca
+105,+10,Nickelback - How You Remind Me,968,44,61536,+3011,378853,56974953,,ca
+106,-6,Radiohead - Creep,796,38,61449,-627,410114,49413757,,ca
+107,-8,sombr - Homewrecker,309,12,61353,-1010,431761,25149928,,ca
+108,+1,"Drake - One Dance (w/ Wizkid, Kyla)",2421,1,61189,+692,402722,144084292,,ca
+109,+21,Britney Spears - My Only Wish (This Year),274,34,61098,+5559,414272,17402117,,ca
+110,-23,Gigi Perez - Sailor Song,859,3,60858,-3839,433993,85245456,,ca
+111,+36,The Pogues - Fairytale of New York (w/ Kirsty MacColl),172,33,60775,+7244,407880,11571707,,ca
+112,+4,The Jackson 5 - I Saw Mommy Kissing Santa Claus,171,41,60693,+2472,448688,11939881,,ca
+113,-7,Don Toliver - E85,316,6,60628,-510,415028,26000274,,ca
+114,-18,Steve Lacy - the feeling,77,46,60477,-2525,437919,4346948,,ca
+115,-2,Carly Rae Jepsen - Run Away With Me,107,38,60447,+1443,410634,2011365,,ca
+116,+33,Bing Crosby - Do You Hear What I Hear? - Remastered 2006,76,16,60318,+7061,411645,3719664,,ca
+117,-14,Katy Perry - The One That Got Away,251,35,60037,-1599,404623,16477852,,ca
+118,+17,Chris Rea - Driving Home for Christmas - 2019 Remaster,187,24,59517,+4888,441225,13522657,,ca
+119,-31,Zach Bryan - Lies (w/ Lana Del Rey),57,2,59292,-5330,455636,5921363,,ca
+120,-9,Harry Styles - Coming Up Roses,77,9,59157,-275,386067,5085871,,ca
+121,-20,Noah Kahan - Draw You Out (w/ The Hunger Games),69,4,59149,-2901,437322,4529233,,ca
+122,=,Kings of Leon - Sex on Fire,408,43,59066,+2118,371266,23532761,,ca
+123,-15,Noah Kahan - Stick Season,1347,1,58765,-1816,427620,139879203,,ca
+124,+4,Cody Johnson - Take Me Back (Leave Me There),120,35,58613,+2316,388132,7410765,,ca
+125,-21,Harry Styles - Sign of the Times,448,12,57950,-3255,419535,24528785,,ca
+126,-9,Drake - Headlines,632,51,57859,-360,409616,36559383,,ca
+127,-8,Faouzia - UNETHICAL,58,72,57627,-426,393739,2973056,,ca
+128,+8,Rihanna - Don't Stop The Music,543,39,57123,+2672,303195,30502867,,ca
+129,-4,sombr - 12 to 12,500,11,56991,+214,388680,37761105,,ca
+130,-12,Ariana Grande - hate that i made you love me,197,2,56897,-1279,400256,21236928,,ca
+131,-2,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",92,32,56766,+944,389392,5431162,,ca
+132,+37,Nat King Cole - Joy To The World - Remastered 1999,7,89,56727,+6855,328703,375583,,ca
+133,=,Coldplay - Viva La Vida,1340,27,56610,+1696,209959,74489904,,ca
+134,+25,"Bleachers - Merry Christmas, Please Don't Call",25,89,56337,+4561,389133,1643286,,ca
+135,+18,Slayyyter - brand new chanel$,7,135,55893,+3389,306764,361860,,ca
+136,+2,AC/DC - Thunderstruck,910,55,55713,+1321,374733,46571908,,ca
+137,+4,Evanescence - Bring Me To Life,247,49,55574,+1595,254065,12206694,,ca
+138,-17,Foo Fighters - Everlong,700,47,55516,-1605,393100,33653186,,ca
+139,-29,Don Toliver - Party With The Boys,21,28,55514,-4098,449083,1229288,,ca
+140,-28,Zach Bryan - Something in the Orange,1679,8,55512,-3715,399662,152583053,,ca
+141,-14,Tory Lanez - The Color Violet,1435,8,55259,-1290,387424,90117141,,ca
+142,+1,Disco Lines - No Broke Boys (w/ Tinashe),551,3,55125,+1274,398075,60064292,,ca
+143,+3,Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI),21,32,55091,+1539,315574,1216454,,ca
+144,+19,J. Cole - No Role Modelz,3031,20,54802,+3371,106233,128630999,,ca
+145,+16,Michael Jackson - Billie Jean,416,4,54644,+3128,304348,30259680,,ca
+146,-2,"Drake - Hold On, We're Going Home (w/ Majid Jordan)",332,74,54624,+808,264096,3373917,,ca
+147,-10,Kings of Leon - Wait for Me,79,41,53825,-581,370627,4231990,,ca
+148,+8,Tate McRae - Sports car,590,3,53507,+1453,299843,55095245,,ca
+149,+9,Hozier - Too Sweet,989,1,53503,+1559,297399,109818350,,ca
+150,=,Shaboozey - A Bar Song (Tipsy),973,1,53349,+195,395735,163227088,,ca
+151,=,Alyssa Grace - bloodstream,161,38,53273,+179,363551,9687732,,ca
+152,-13,SIENNA SPIRO - Great Expectation,146,27,53158,-968,378172,8878725,,ca
+153,+9,Olivia Rodrigo - cigarette smoke,53,16,52615,+1164,259825,3293905,,ca
+154,+6,Lord Huron - The Night We Met,1692,52,52524,+763,248532,76466272,,ca
+155,-15,Miguel - Sure Thing,729,10,52521,-1473,382362,46030317,,ca
+156,-22,Olivia Rodrigo - drop dead,239,1,52412,-2359,381079,23118588,,ca
+157,-3,Bella Kay - iloveitiloveitiloveit,289,2,52316,-123,259760,25677489,,ca
+158,+22,Finn Askew - Music All Over Her Body,3,158,52302,+3344,148208,148208,,ca
+159,-4,Morgan Wallen - Been By Now,141,2,52107,+20,358798,12365858,,ca
+160,+36,Gayla Peevey - I Want a Hippopotamus for Christmas (Hippo the Hero),85,62,52080,+5222,217817,6180393,,ca
+161,+27,"Pitbull - Give Me Everything (w/ Ne-Yo, AFROJACK, Nayer)",783,42,52053,+4181,99925,43354225,,ca
+162,+13,Don Toliver - No Pole,618,22,52017,+2658,145730,40747719,,ca
+163,RE,Andy Williams - Happy Holiday / The Holiday Season,124,51,51784,,172713,9009516,,ca
+164,-44,Don Toliver - DONCHELLA,8,37,51777,-5506,407050,505801,,ca
+165,-1,Nirvana - Smells Like Teen Spirit - Remastered,897,86,51473,+265,249102,41050598,,ca
+166,-9,Teddy Swims - Lose Control,1166,3,51467,-499,348580,131318346,,ca
+167,-15,Hozier - Take Me To Church,2129,1,51359,-1360,258941,91756628,,ca
+168,RE,Michael BublÃ© - White Christmas (duet with Shania Twain) (w/ Shania Twain),280,2,51134,,168278,12678561,,ca
+169,-24,Steve Lacy - oh yeah?,129,6,51121,-2559,309514,9643951,,ca
+170,=,Staind - It's Been Awhile,86,87,51014,+1202,147353,4127077,,ca
+171,-23,Thekidszn - IMPULSIVE,59,65,50972,-2456,382645,3016961,,ca
+172,-41,"Don Toliver - $100,000,000",8,20,50928,-4603,442101,572029,,ca
+173,+25,"*NSYNC - Merry Christmas, Happy Holidays",185,49,50878,+4283,201665,11223441,,ca
+174,+7,Gorillaz - Feel Good Inc,577,53,50628,+1830,99426,30907089,,ca
+175,+1,SIENNA SPIRO - The End Of The World,2,175,50539,+1218,99860,99860,,ca
+176,-9,Three Days Grace - I Hate Everything About You,339,87,50517,+477,242109,16791515,,ca
+177,-6,Treaty Oak Revival - Missed Call,133,112,50332,+525,245744,6205859,,ca
+178,-12,Ella Langley - you look like you love me (w/ Riley Green),499,29,50283,+239,289176,31006130,,ca
+179,+13,Morgan Wallen - I Got Better,571,6,49465,+1740,236789,45201247,,ca
+180,+10,Tame Impala - Dracula - JENNIE Remix (w/ JENNIE),245,7,49417,+1660,97174,19358590,,ca
+181,-7,Buffalo Traffic Jam - Fool's Gold,81,73,49348,-20,336409,3960081,,ca
+182,-17,Taylor Swift - The Fate of Ophelia,435,1,49282,-793,354514,65927248,,ca
+183,-5,Oasis - Wonderwall - Remastered,309,11,49170,+76,241536,16060444,,ca
+184,RE,Michael BublÃ© - Christmas (Baby Please Come Home),135,32,49134,,169869,7250361,,ca
+185,-6,Taylor Swift - Patient Zero,78,1,49019,-69,342014,8661991,,ca
+186,RE,Michael BublÃ© - Santa Claus Is Coming to Town,321,20,49007,,220646,17783319,,ca
+187,-45,Don Toliver - CENTERSTAGE (w/ Roy Blair),8,21,48837,-5049,430113,559703,,ca
+188,-6,Drake - Passionfruit,1269,1,48805,+425,286774,67103105,,ca
+189,-21,Zach Bryan - Pink Skies,924,6,48480,-1413,243378,83764608,,ca
+190,-18,Dexter and The Moonrocks - Freakinâ Out,247,19,48466,-1309,255770,16266936,,ca
+191,-14,sombr - undressed,549,2,48451,-812,97714,47129973,,ca
+192,-5,Prince - Purple Rain,156,20,48272,+270,96274,8302614,,ca
+193,-9,Justin Bieber - DAISIES,517,1,48198,+127,335188,54667333,,ca
+194,=,Creedence Clearwater Revival - Have You Ever Seen The Rain,1433,34,48081,+739,287088,83635962,,ca
+195,RE,Coldplay - Christmas Lights,141,24,48036,,151851,8005710,,ca
+196,-7,Laufey - Santa Baby,50,55,47857,+44,383483,3900441,,ca
+197,RE,Nelly Furtado - Promiscuous (w/ Timbaland),677,21,47506,,47506,33942171,,ca
+198,-13,The Police - Every Breath You Take,912,14,47314,-738,241850,52627003,,ca
+199,RE,3 Doors Down - Kryptonite,232,40,47207,,47207,11289258,,ca
+200,-27,Noah Kahan - The Great Divide,297,1,47132,-2504,351974,21848653,,ca
