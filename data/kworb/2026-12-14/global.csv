@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,Wham! - Last Christmas,605,1,7953370,+1392136,45399877,1963746867,,global
+2,=,Mariah Carey - All I Want for Christmas Is You,664,1,7721877,+1403788,43447271,2280909559,,global
+3,=,Bobby Helms - Jingle Bell Rock,458,3,6222257,+1234660,33919260,1324470111,,global
+4,=,Brenda Lee - Rockin' Around The Christmas Tree,453,2,6172079,+1258748,34328928,1468459587,,global
+5,+1,Ariana Grande - Santa Tell Me,528,3,5380622,+978202,30277825,1307758609,,global
+6,+1,Sia - Snowman,371,6,5173995,+838050,29750800,936577140,,global
+7,+2,Kelly Clarkson - Underneath the Tree,347,5,5076774,+1000927,28944475,906578554,,global
+8,+4,JosÃ© Feliciano - Feliz Navidad,359,7,4571042,+1002520,24292508,829815806,,global
+9,+4,Dean Martin - Let It Snow! Let It Snow! Let It Snow!,321,5,4502041,+977687,24824162,871824987,,global
+10,+4,Andy Williams - It's the Most Wonderful Time of the Year,441,5,4469302,+946822,25044437,1060115801,,global
+11,-6,Ashe - Stop The Wedding!,96,1,4292788,-201738,29632506,307803161,,global
+12,+3,The Ronettes - Sleigh Ride,306,9,4267694,+887099,23706666,694128701,,global
+13,+3,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,491,3,4187793,+811799,23525572,1190372361,,global
+14,-4,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",123,1,4028261,-19989,27050535,569757139,,global
+15,-7,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",44,1,3825355,-270180,25319899,133654510,,global
+16,+5,Michael BublÃ© - Holly Jolly Christmas,387,10,3684958,+722721,21155015,766313549,,global
+17,+10,Darlene Love - Christmas (Baby Please Come Home),214,16,3409216,+692355,19265455,414090422,,global
+18,-7,Jamie Miller - Babydoll,70,6,3395404,-179841,24010018,170860003,,global
+19,+9,Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999,50,19,3385330,+673476,19195418,55223755,,global
+20,+2,Justin Bieber - Mistletoe,422,11,3365612,+506698,19569911,802401034,,global
+21,+8,John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono),200,12,3313217,+668758,18459671,484014226,,global
+22,-5,Olivia Rodrigo - the cure,205,1,3216892,-117770,23802885,691509653,,global
+23,-5,Tate McRae - Housewife,58,1,3079008,-209695,22357358,255499587,,global
+24,+2,"DG e BatidÃ£o Stronda - Resenha 011 (w/ Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari)",12,24,2970996,+253373,16777379,25665137,,global
+25,+17,Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011,186,14,2896671,+574333,16506131,444597363,,global
+26,-7,sombr - back to friends,635,1,2889173,-190237,20589288,2386800810,,global
+27,+19,Shakin' Stevens - Merry Christmas Everyone,259,16,2740535,+612810,15283444,468792990,,global
+28,-3,Katy Perry - The One That Got Away,269,3,2695503,-69373,18722710,748896924,,global
+29,-6,ADÃLA - Ain't In LA,137,2,2679499,-126787,19090549,387307651,,global
+30,-6,ADÃLA - Nicole Kidman,100,2,2668969,-101321,18882226,349193966,,global
+31,+31,Elton John - Step Into Christmas,186,19,2646991,+702411,11672188,292640954,,global
+32,-1,Neton Vega - Olimpo (w/ Fuerza Regida),45,27,2616991,+39373,16767865,80246011,,global
+33,-3,Justin Bieber - Beauty And A Beat (w/ Nicki Minaj),289,1,2585240,+354,17166960,1050792956,,global
+34,-2,Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI),55,5,2531291,-21846,17640836,133864378,,global
+35,+19,"Kelly Clarkson - Santa, Canât You Hear Me (w/ Ariana Grande)",104,29,2481853,+453471,13818702,201994377,,global
+36,+28,"Perry Como - It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",254,17,2448822,+517308,13163613,439273090,,global
+37,+28,Chuck Berry - Run Rudolph Run - Single Version,192,22,2428963,+510898,12587050,314409465,,global
+38,-18,"Don Toliver - VOGUE (w/ Tame Impala, FKA twigs)",9,11,2417612,-546981,18832993,25357449,,global
+39,-6,Olivia Dean - Man I Need,480,2,2407235,-76039,16336092,1604112362,,global
+40,-6,Djo - End of Beginning,1030,1,2340650,-123472,16196660,3025171898,,global
+41,+33,Chris Rea - Driving Home for Christmas - 2019 Remaster,221,9,2330400,+471965,13067998,459921037,,global
+42,-5,Lady Gaga - Die With A Smile (w/ Bruno Mars),849,1,2326944,-86365,16719145,4147708097,,global
+43,-2,Malcolm Todd - Earrings,258,1,2284149,-65135,17297389,790311251,,global
+44,-9,The Goo Goo Dolls - Iris,1185,6,2278917,-179097,16101608,2553005698,,global
+45,-9,The Neighbourhood - Sweater Weather,2386,10,2277929,-148684,16354257,4458034800,,global
+46,-7,P!nk - Just Give Me a Reason (w/ Nate Ruess),200,11,2277316,-91812,16174515,260517943,,global
+47,+38,Eagles - Please Come Home for Christmas - Eagles 2013 Remaster,101,19,2209452,+454796,11899295,194220829,,global
+48,-8,Olivia Rodrigo - stupid song,184,1,2207929,-151010,16766322,543622122,,global
+49,+37,Mykola Dmytrovych Leontovych - Carol of the Bells (w/ John Williams),139,22,2179158,+437967,12849505,250769151,,global
+50,+34,Band Aid - Do They Know It's Christmas? - 1984 Version,338,3,2152274,+397208,12146234,584149395,,global
+51,+45,Nat King Cole - Deck The Hall - Remastered 1999,17,37,2142163,+462960,12327379,26623134,,global
+52,-8,Ella Langley - Choosin' Texas,346,8,2140077,-26719,14853157,823707184,,global
+53,-10,Temper City - Self Aware,251,5,2123855,-76041,14833390,655869869,,global
+54,-9,Shawn Mendes - Treat You Better,835,4,2096475,-43324,14976337,1205971440,,global
+55,+20,Felipe e Rodrigo - PÃ³s - Ao Vivo,65,7,2069108,+215134,12219429,135851606,,global
+56,-7,Ravyn Lenae - Love Me Not,634,5,2067210,-45814,17001511,1582143365,,global
+57,-7,Olivia Rodrigo - deja vu,697,3,2052335,-42394,14010704,1179663153,,global
+58,+40,Ed Sheeran - Merry Christmas (w/ Elton John),146,16,2046984,+387228,11341451,307041337,,global
+59,-12,Gigi Perez - Sailor Song,847,5,2037632,-86989,15499394,2294047869,,global
+60,-3,Rey Quinto - ATRAVESAO (w/ Peso Pluma),13,57,2018286,+24119,12793752,21603768,,global
+61,-6,Olivia Dean - So Easy (To Fall In Love),442,5,1993546,-21272,12702258,1196385153,,global
+62,-6,Dominic Fike - Babydoll,385,1,1978619,-20692,14306039,1200538265,,global
+63,-5,Michael Jackson - Billie Jean,629,1,1968033,-3419,12617373,1326725281,,global
+64,-12,The Killers - Mr. Brightside,1948,22,1959184,-120884,13967950,2181649901,,global
+65,-17,CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook),10,8,1957819,-161330,15169303,24406336,,global
+66,-15,BTS - SWIM,268,1,1945647,-148139,14657579,1067243008,,global
+67,-14,SIENNA SPIRO - Great Expectation,158,12,1944861,-109440,14839388,309595616,,global
+68,+43,Frank Sinatra - Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet),358,10,1937806,+361350,10771193,564002420,,global
+69,+40,The Pogues - Fairytale of New York (w/ Kirsty MacColl),269,18,1931057,+347595,10266837,340996038,,global
+70,=,"El Bogueto - Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",159,39,1921718,+41659,12601253,241789017,,global
+71,-11,"Drake - One Dance (w/ Wizkid, Kyla)",2401,1,1919741,-31611,12478629,3623236194,,global
+72,-11,Arctic Monkeys - I Wanna Be Yours,1620,11,1910553,-36574,13695239,3617898756,,global
+73,+53,Frank Sinatra - Jingle Bells - Remastered 1999,140,25,1906120,+391196,10635830,248414119,,global
+74,+49,Elvis Presley - Blue Christmas,275,14,1903074,+372695,10555774,366776427,,global
+75,-16,Radiohead - Creep,1108,22,1882400,-88222,13575361,1863386737,,global
+76,+14,"Bleachers - Merry Christmas, Please Don't Call",32,65,1862428,+135188,12137653,47634314,,global
+77,+57,"Bing Crosby - White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",64,21,1838122,+347095,10222851,140402348,,global
+78,-12,The Police - Every Breath You Take,1885,6,1831826,-85523,13346362,2871848680,,global
+79,-10,"The Weeknd - One Of The Girls (w/ JENNIE, Lily-Rose Depp)",1162,2,1823592,-61966,12904891,2890346849,,global
+80,+55,Pentatonix - Hallelujah,137,31,1822833,+342302,10650151,203019097,,global
+81,-18,Tame Impala - Loser,135,1,1798219,-136874,12632808,341346320,,global
+82,+58,Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton),113,38,1790850,+330155,9928569,183910034,,global
+83,-10,The Weeknd - Starboy (w/ Daft Punk),2361,1,1771188,-91766,12447246,4100021845,,global
+84,-16,Harry Styles - Coming Up Roses,77,8,1759026,-145807,13004945,151688275,,global
+85,-4,Alex Warren - Ordinary,674,1,1757186,-66170,12511800,2308596648,,global
+86,-3,Billie Eilish - BIRDS OF A FEATHER,940,1,1753429,-63855,13126084,4101751911,,global
+87,+86,"Bruce Springsteen - Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",108,25,1749315,+417213,4425682,170593524,,global
+88,-11,Ariana Grande - hate that i made you love me,198,1,1740763,-100153,12755861,632229465,,global
+89,-18,French Montana - Unforgettable (w/ Swae Lee),1174,3,1735429,-139498,11256988,1699750835,,global
+90,-11,Bruno Mars - Locked out of Heaven,1814,14,1727919,-106028,11770073,2532060574,,global
+91,+4,Fuerza Regida - La Noche Perfecta (w/ Neton Vega),5,91,1722938,+37528,7489954,7489954,,global
+92,+66,The Beach Boys - Little Saint Nick - Stereo Version,7,92,1717884,+335790,8178396,9548272,,global
+93,-6,Oasis - Wonderwall - Remastered,1149,1,1710827,-23067,11671146,1184653665,,global
+94,+61,Jonas Brothers - Like It's Christmas,86,44,1707329,+304972,5819446,127037108,,global
+95,-57,"Justice - My Only Vice (w/ The Weeknd, Grand Theft Auto VI)",2,38,1701167,-675543,4077877,4077877,,global
+96,-24,Season 25 - Shotta's.,35,52,1691844,-178155,12000859,53743457,,global
+97,-17,SIENNA SPIRO - The End Of The World,5,77,1691449,-136681,8077327,8077327,,global
+98,-7,Bad Bunny - DtMF,707,1,1685858,-39991,12410323,2283316323,,global
+99,-23,Harry Styles - Sign of the Times,597,13,1685769,-157928,13121797,863490309,,global
+100,+66,Bing Crosby - Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters),46,32,1683909,+332280,4483787,87384047,,global
+101,+63,Burl Ives - A Holly Jolly Christmas - Single Version,258,13,1681439,+325476,5784616,410570498,,global
+102,-20,Lord Huron - The Night We Met,1593,15,1680352,-138634,11770503,2882951008,,global
+103,+72,Frank Sinatra - Have Yourself A Merry Little Christmas - Remastered,79,29,1678273,+348644,9616398,143449373,,global
+104,-37,FINNEAS - My Moon My Man,17,60,1677434,-232729,12108883,26733865,,global
+105,-27,Evanescence - Bring Me To Life,607,41,1666604,-171206,11485349,868459191,,global
+106,-4,Hamza Malik - Alfaaz (w/ Zain Zohaib),70,26,1658411,+49389,11536832,114991626,,global
+107,-19,Anuel AA - Vuelve,24,18,1637810,-95595,11375741,39653523,,global
+108,-14,Arctic Monkeys - 505,1803,40,1625841,-78164,11358943,2678492700,,global
+109,+78,Laufey - Winter Wonderland,36,34,1620551,+319617,9647537,64655239,,global
+110,+74,Eartha Kitt - Santa Baby (w/ Henri RenÃ© and His Orchestra),7,86,1600278,+291780,5724234,9672055,,global
+111,-14,Vance Joy - Riptide,2852,16,1598451,-76469,10535643,3143212828,,global
+112,-19,Arctic Monkeys - Do I Wanna Know?,1514,55,1595137,-110725,11334468,1344280264,,global
+113,-24,Faouzia - UNETHICAL,73,64,1588615,-143020,11728956,103498138,,global
+114,-14,Coldplay - Viva La Vida,1595,27,1574544,-69292,9820134,2483554581,,global
+115,+45,JoÃ£o Gustavo e Murilo - Postinho de Gasolina (w/ Grelo),77,25,1564191,+187171,7969185,120123480,,global
+116,-10,Ed Sheeran - Shape of You,3081,1,1560899,-37321,10404407,4621110752,,global
+117,RE,Britney Spears - My Only Wish (This Year),207,29,1558366,,3008401,270278485,,global
+118,RE,Mariah Carey - Christmas (Baby Please Come Home),145,31,1550628,,4257956,216176706,,global
+119,+57,"MC Jvila - Geme Baixo (w/ Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino)",10,119,1544157,+221155,2867159,12279562,,global
+120,-19,Olivia Rodrigo - drop dead,240,1,1542941,-77701,11594178,648428377,,global
+121,-17,Taylor Swift - The Fate of Ophelia,436,1,1531230,-70683,11304175,1795666221,,global
+122,-17,Mac Miller - Cinderella (w/ Ty Dolla $ign),207,18,1530352,-68267,11533884,410248986,,global
+123,-8,Bad Bunny - BAILE INoLVIDABLE,707,2,1530208,-27623,10919851,1875789954,,global
+124,+29,Shakira - Dai Dai (w/ Burna Boy),206,1,1525157,+119531,9674015,597754768,,global
+125,-17,OneRepublic - Counting Stars,2759,31,1524757,-61766,8791101,2738498025,,global
+126,+45,Olivia Rodrigo - take me home (4 christmas),11,42,1520324,+184407,7907064,14867170,,global
+127,+72,Sabrina Carpenter - A Nonsense Christmas,52,32,1515863,+248147,5437627,109747871,,global
+128,-36,Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI),19,20,1506056,-203316,11415687,37237939,,global
+129,-17,The Weeknd - Die For You,1719,9,1501877,-71617,9901941,2827397145,,global
+130,-27,Bruno Mars - Risk It All,289,1,1499605,-108836,10826609,757430375,,global
+131,-32,Anuel AA - Sexo Nama (w/ De La Rose),16,12,1499541,-147942,12117523,30495282,,global
+132,RE,Donny Hathaway - This Christmas,39,42,1495056,,2671616,72379125,,global
+133,-4,GDEE - Alice,6,128,1493596,-16330,8314759,8314759,,global
+134,-12,Bad Bunny - EoO,702,4,1489887,-44918,10185903,1420509681,,global
+135,-21,Sam Fender - Rein Me In (w/ Olivia Dean),289,45,1483691,-81590,10540832,469790922,,global
+136,-17,Tame Impala - Dracula - JENNIE Remix (w/ JENNIE),302,7,1480850,-62625,9673045,616529832,,global
+137,-30,Bruno Mars - Just the Way You Are,1463,24,1480539,-115042,10286652,2098426987,,global
+138,+32,"DG e BatidÃ£o Stronda - Resenha dos Amigos 4.0 (w/ Luan Pereira, ZÃ© Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",2,138,1478371,+141528,2815214,2815214,,global
+139,-21,Rihanna - Only Girl (In The World),385,45,1478244,-74777,4418809,509685103,,global
+140,-24,Dave - Raindance (w/ Tems),375,5,1472788,-84687,11276160,914483619,,global
+141,RE,Gene Autry - Here Comes Santa Claus (Right Down Santa Claus Lane),58,40,1470740,,2839342,103181164,,global
+142,-21,Rihanna - Don't Stop The Music,378,56,1470521,-66496,6903578,531478542,,global
+143,-12,The 1975 - About You,120,93,1469358,-33575,10562574,148159437,,global
+144,-34,Gorillaz - Feel Good Inc,705,39,1468464,-113011,9661918,1057558139,,global
+145,+11,"DG e BatidÃ£o Stronda - Resenha dos Amigos 2.0 ( Especial ) (w/ Iguzin, DLIMA7, Bernardo Gomes, Ana Liz, Sofia Reis, Davi Motta, Camila Miranda)",2,145,1462358,+66617,2858099,2858099,,global
+146,-26,The Neighbourhood - Reflections,133,54,1461704,-81248,10621553,185901834,,global
+147,-30,Dua Lipa - Training Season,291,7,1461056,-92787,10114950,547505365,,global
+148,-35,SIENNA SPIRO - Die On This Hill,367,8,1448456,-117092,11285129,698980533,,global
+149,-25,HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR)),254,21,1445670,-78725,9354792,427690050,,global
+150,-18,Jennifer Lopez - On The Floor (w/ Pitbull),201,21,1440793,-60336,8526778,349527702,,global
+151,-18,The Weeknd - Blinding Lights,2565,1,1435249,-63572,8430073,5619559841,,global
+152,-16,Miguel - Sure Thing,732,14,1428964,-48202,10782548,1111653644,,global
+153,-25,Billie Eilish - WILDFLOWER,940,8,1417849,-93105,10988524,2341780437,,global
+154,-16,Danny Ocean - Me RehÃºso,858,18,1415054,-52330,7941100,1121315639,,global
+155,-30,Nirvana - Smells Like Teen Spirit - Remastered,993,67,1413340,-106695,9809793,1205337987,,global
+156,-2,Fuerza Regida - COQUETA (w/ Grupo Frontera),574,76,1412739,+7502,9525737,780466762,,global
+157,-14,Benson Boone - Beautiful Things,1059,1,1410267,-33870,9633845,3257484031,,global
+158,RE,Queen - Thank God It's Christmas,3,136,1406310,,2735473,3978819,,global
+159,-10,"Tyler, The Creator - See You Again (w/ Kali Uchis)",1332,13,1391345,-23420,9615185,2391116962,,global
+160,-15,Kendrick Lamar - All The Stars (w/ SZA),1281,2,1385548,-56161,9398062,2217186931,,global
+161,+19,ILLIT - ì²´í¬íê² ì´,31,69,1382963,+67369,9428075,41708891,,global
+162,-23,Cigarettes After Sex - Apocalypse,1559,44,1382185,-79073,9989248,2203000993,,global
+163,RE,Vince Guaraldi Trio - Christmas Time Is Here - Vocal / Remastered 2026,2,163,1380637,,2561912,2561912,,global
+164,-1,Michael Jackson - Beat It,254,5,1379594,+6297,9148131,605617853,,global
+165,-35,sombr - My Body Isn't Ready,98,61,1369694,-137274,10078086,131682359,,global
+166,-29,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1436,47,1367614,-100284,5391980,1852957285,,global
+167,-23,Keane - Somewhere Only We Know,1442,60,1355324,-87321,8400344,1943282210,,global
+168,-20,JAÅ¸-Z - Empire State Of Mind (w/ Alicia Keys),156,81,1354997,-60230,6873758,201598623,,global
+169,-17,Gracie Abrams - Thatâs So True,712,3,1351926,-54773,9536754,1881641637,,global
+170,-2,KAROL G - Si Antes Te Hubiera Conocido,848,4,1350767,+3220,9020801,1954390746,,global
+171,-30,Lana Del Rey - Young And Beautiful,566,74,1340733,-111422,9359229,728600978,,global
+172,-26,"Pitbull - Give Me Everything (w/ Ne-Yo, AFROJACK, Nayer)",763,58,1339908,-99331,4076746,1067291122,,global
+173,-16,Bruno Mars - That's What I Like,1519,5,1338233,-45213,7723738,2206396327,,global
+174,-47,Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI),23,20,1337901,-176773,9613460,33731604,,global
+175,-28,Guns N' Roses - Sweet Child O' Mine,705,78,1336330,-83362,7753928,864196719,,global
+176,RE,Coldplay - Christmas Lights,176,23,1334242,,2493245,199342685,,global
+177,-26,Rihanna - Umbrella (w/ JAÅ¸-Z),238,15,1327561,-84071,8930336,320035530,,global
+178,-16,Post Malone - Sunflower - Spider-Man: Into the Spider-Verse (w/ Swae Lee),2555,1,1327557,-48147,9154329,4000992016,,global
+179,-18,Tears For Fears - Everybody Wants To Rule The World,1189,36,1324845,-51034,4000264,1509907409,,global
+180,-38,Linkin Park - In the End,1277,8,1314185,-130351,8210689,1860824574,,global
+181,+7,Emmanuel Cortes - Amor,179,75,1313651,+15904,6391410,235306868,,global
+182,+15,Fuerza Regida - Es de Tejas,2,182,1310379,+39995,2580763,2580763,,global
+183,-18,Fleetwood Mac - Dreams - 2001 Remaster,244,43,1302902,-52324,9224265,400126374,,global
+184,-17,Anuel AA - Amanece (w/ Haze),219,20,1299173,-48451,8481105,247532931,,global
+185,-26,Drake - Janice STFU,192,4,1298717,-80272,9670983,410735913,,global
+186,-1,Shawn Mendes - There's Nothing Holdin' Me Back,814,5,1297043,-9821,9562776,1061998704,,global
+187,-18,Ariana Grande - Into You,540,12,1288091,-54113,7769433,625426104,,global
+188,-10,Oscar Maydon - Tu Boda (w/ Fuerza Regida),299,4,1285468,-36426,9057904,671576554,,global
+189,-12,a-ha - Take on Me - 2015 Remaster,166,60,1281826,-40554,6373108,212751114,,global
+190,-11,Anuel AA - Las mas bonitas son p#tas,52,53,1281278,-35141,8967599,65612329,,global
+191,+5,Shakira - Hips Don't Lie (w/ Wyclef Jean),564,25,1277327,+5024,2549630,790231762,,global
+192,-9,SHEAN - ako ang bagyo,48,57,1274670,-33844,9493122,65034976,,global
+193,-7,TLC - No Scrubs,103,47,1274566,-27441,9199735,149768683,,global
+194,-44,Hoobastank - The Reason,58,105,1269628,-144314,6499626,72185473,,global
+195,RE,The Jackson 5 - I Saw Mommy Kissing Santa Claus,43,36,1268636,,1268636,67976926,,global
+196,RE,Taylor Swift - Christmas Tree Farm,56,52,1265548,,2373045,92771275,,global
+197,-6,Sean Paul - No Lie (w/ Dua Lipa),351,72,1262597,-20859,3767022,270780172,,global
+198,-24,"HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra NatÃ©)",146,46,1258889,-71184,2588962,214784972,,global
+199,RE,"Sai Abhyankkar - Veezha Veera (From ""O.M: Operation Mole"") (w/ Tippu, Arun Srinivasan)",12,115,1255687,,2469358,14747551,,global
+200,-11,Ed Sheeran - Perfect,3314,3,1238726,-54906,8713547,3851892922,,global
