@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,L2B - Dedans,46,1,374721,+37054,2520932,10704410,,fr
+2,=,Tiakola - Jet Lag (w/ Jorja Smith),88,1,341147,+34605,2281117,18077673,,fr
+3,=,Aya Nakamura - Tchiki,36,3,296312,+25832,1988579,6571460,,fr
+4,=,Le Crime - Bodycount (w/ TK),84,3,296097,+41584,1935956,19757491,,fr
+5,=,Vacra - Fille Ã  Papa (w/ La Rvfleuze),95,1,282286,+34083,1884586,42012386,,fr
+6,=,Tiakola - MÃ©lo DÃ©calÃ©,193,1,269784,+24682,1907295,48017103,,fr
+7,+1,Mauvais djo - 12,71,5,246064,+21324,1644122,13756998,,fr
+8,-1,Mauvais djo - 4,78,4,241883,+15178,1618200,16367693,,fr
+9,+2,Jok'air - NoumÃ©a (w/ Linema),81,9,220974,+28730,1475783,12599325,,fr
+10,+2,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",60,1,218244,+29375,1562428,10934049,,fr
+11,+3,Tiakola - La Nocturne (w/ Theodora),88,2,213459,+44190,1332533,18890320,,fr
+12,+1,Cherry Pie - BIR HAKEIM,90,6,197483,+18040,1281188,16554929,,fr
+13,-4,Mariah Carey - All I Want for Christmas Is You,423,1,188627,-22334,1317804,53327935,,fr
+14,+1,TeddyBear - Chaussures Roses,93,12,182974,+14902,1192823,11153105,,fr
+15,+1,RnBoi - J'assume,67,3,181956,+19093,1232793,14715460,,fr
+16,-6,Wham! - Last Christmas,313,2,172452,-21595,1188331,36750809,,fr
+17,=,disiz - melodrama (w/ Theodora),452,1,169254,+11650,1129058,171893619,,fr
+18,+1,Aya Nakamura - Sexy Nana (w/ La Rvfleuze),228,1,168985,+16860,1155216,73337146,,fr
+19,+2,Ninho - La vie qu'on mÃ¨ne,2832,2,166333,+16176,1073558,304704181,,fr
+20,=,Mauvais djo - Maladie,258,3,163400,+13052,1140367,60899436,,fr
+21,+2,Djaksparo - Scuba (w/ Gambi),27,21,160883,+12404,1001568,2854341,,fr
+22,+2,Lagui - Roulette Russe,26,9,159537,+11772,1104682,4448192,,fr
+23,-1,Mauvais djo - Wagyu,137,9,156354,+7711,1150739,24603061,,fr
+24,+5,SDM - ÃA CHAUFFE,39,4,155253,+24567,1098500,6611718,,fr
+25,=,Mauvais djo - PilÃ©,312,1,155080,+10080,1053778,77177857,,fr
+26,=,Aya Nakamura - La pÃ©tasse,204,6,153740,+11504,1073335,33475079,,fr
+27,+18,Le Crime - Amiri (w/ Gambi),69,19,151676,+40862,988847,7500722,,fr
+28,+8,Bouss - Naomi Campbell,15,26,148322,+29152,943478,1643734,,fr
+29,-2,Leto - Pineapple,256,2,148211,+13787,980266,61730269,,fr
+30,+4,Jamie Miller - Babydoll,54,18,146615,+24535,1031709,5541493,,fr
+31,+1,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",81,17,145854,+21012,1002803,10250838,,fr
+32,-4,Damso - Î. Signaler,1312,5,145710,+11942,955046,87836354,,fr
+33,-2,ESTL - Te rencontrer encore,95,25,142116,+15547,959003,10588270,,fr
+34,-16,Sia - Snowman,247,5,141753,-11564,932503,25144092,,fr
+35,-2,PLK - Pocahontas,284,1,136472,+14276,919250,81311712,,fr
+36,+4,Nono La Grinta - LOVE YOU,435,2,133626,+16680,888285,108906899,,fr
+37,-2,Mous-K - Gandhi (w/ Lagui),18,22,130719,+10876,911053,2376595,,fr
+38,+3,GIMS - VIVE LA MONNAIE (w/ Mauvais djo),158,13,129117,+12767,878943,23214867,,fr
+39,=,Bello&Dallas - SÃ©minaire,197,4,128353,+10671,887353,37520077,,fr
+40,-3,"Werenoi - Jalouse (w/ SDM, Vacra)",313,8,128107,+9783,909318,38125986,,fr
+41,+7,AdÃ¨le Castillon - ÃtÃ© avec toi,148,23,124326,+14289,832897,16697431,,fr
+42,-4,"Niska - Allo Doudou (w/ litleboy lsbeats767, Miimii KDS)",119,36,123981,+5869,810414,11624266,,fr
+43,+4,Lagui - Olivia Valere,163,20,122749,+12668,812947,19946321,,fr
+44,+16,Ninho - Un Poco,1033,6,121661,+20492,737418,83953475,,fr
+45,+5,"Ronisia - Cuenta (w/ Meryl, Shay)",81,6,119976,+12106,845694,14149578,,fr
+46,+8,Ashe - Stop The Wedding!,56,41,119798,+14881,824878,5225465,,fr
+47,+8,Bamby - Pas Jalouse (w/ Kerchak),382,20,119694,+16000,807804,35623156,,fr
+48,-2,Theodora - Habiba,79,3,119315,+8567,804587,13859048,,fr
+49,=,Werenoi - Chemin d'or,1363,4,118596,+10236,818307,153130181,,fr
+50,+6,SDM - CARTIER SANTOS,816,1,118015,+15120,802957,151475021,,fr
+51,+1,Nono La Grinta - Paris,628,1,117661,+10709,796087,124742336,,fr
+52,-8,Ninho - Lettre Ã  une femme,2234,1,117619,+5330,799228,184868889,,fr
+53,+9,Tame Impala - Loser,141,20,115638,+15260,781520,15907942,,fr
+54,+13,Tate McRae - Housewife,67,19,115164,+17327,796337,8113383,,fr
+55,+4,Temper City - Self Aware,237,17,114808,+13524,775942,29969534,,fr
+56,+10,SDM - BANTU MENTALITÃ (w/ Ninho),39,1,113833,+15401,847550,7754538,,fr
+57,+8,La Rvfleuze - Argent Sale - A COLORS SHOW (w/ COLORS),309,4,111368,+12099,793157,47342454,,fr
+58,+3,Timal - Sicario,179,1,110604,+9942,741468,33711305,,fr
+59,-2,Ninho - Dis-moi que tu m'aimes,987,46,110541,+8197,744175,58607699,,fr
+60,+4,Werenoi - Tu connais,1170,7,109444,+10022,738450,140250507,,fr
+61,-31,Brenda Lee - Rockin' Around The Christmas Tree,129,8,108476,-18429,736224,13799160,,fr
+62,-4,Shakira - Dai Dai (w/ Burna Boy),214,2,108462,+6333,722965,42855649,,fr
+63,+6,Werenoi - PÃ©tunias,809,2,108046,+11368,723990,110562902,,fr
+64,+4,Oria - SoirÃ©e mondaine,267,40,107530,+10454,721994,26534415,,fr
+65,-12,Bouss - Cote Ã  la hausse,136,13,106403,+1289,824477,18865333,,fr
+66,+4,Jul - Parfum quartier,470,11,104144,+9941,684295,49528125,,fr
+67,+19,"Franglish - Uber (w/ KeBlack, Mauvais djo)",125,23,102146,+15621,700961,13154125,,fr
+68,+12,Ninho - Putana,2122,3,100737,+11219,661894,172061952,,fr
+69,+6,Gambi - RENÃ CAOVILLA,263,4,99247,+8701,683224,55949513,,fr
+70,-28,Andy Williams - It's the Most Wonderful Time of the Year,161,3,99163,-14202,659084,18142046,,fr
+71,+6,Lagui - MaracanÃ£,207,58,98935,+8957,638293,16775087,,fr
+72,+13,kulturr - mÃ©li-mÃ©lo,280,7,98465,+11474,663089,45871241,,fr
+73,-2,Bouss - DiffÃ©rent,66,34,98441,+4547,759151,5984243,,fr
+74,-1,Bramsito - Criminel (w/ Niska),197,12,97305,+5212,600187,19248576,,fr
+75,+1,"TRIANGLE DES BERMUDES - Ã l'aise (w/ L2B, MC YOSHI, Mauvais djo, Kokosvoice)",260,9,97246,+7059,668752,37771295,,fr
+76,+19,Tiakola - CÅur De Pirate,88,9,95952,+15028,629643,8891945,,fr
+77,-5,Lagui - La donneuse (w/ Gazo),49,48,95540,+2847,683307,4464160,,fr
+78,+31,Ninho - Vrais,762,14,95342,+18857,653917,82535129,,fr
+79,-36,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,192,4,94630,-18037,639477,17808154,,fr
+80,+18,Faouzia - UNETHICAL,39,69,94357,+14360,634670,2907304,,fr
+81,+1,Djadja & Dinaz - J'fais mes affaires,1486,16,94020,+6423,630552,86192543,,fr
+82,-4,Damso - Î. Macarena,2801,1,93916,+3942,639366,200327637,,fr
+83,+1,Tiakola - Mode de vie,88,17,93877,+6711,645816,8045931,,fr
+84,-1,La Rvfleuze - Serrure #5,494,5,93735,+6317,641626,66186574,,fr
+85,+2,Dadju - CompliquÃ©,663,6,91647,+7006,587430,54476044,,fr
+86,+5,Eva - Sur la piste,116,72,91160,+9375,625313,8702833,,fr
+87,+16,Guy2Bezbar - Today (w/ Mauvais djo),9,80,90986,+12538,568279,731142,,fr
+88,+1,Manon Lisa - Le Petit PÃªcheur,181,45,90603,+8261,603437,15790915,,fr
+89,-10,Bouss - Mosseba,14,41,90339,+796,657453,1187030,,fr
+90,+39,Bouss - Biff pas d'love,469,4,90011,+19178,598989,61929733,,fr
+91,+19,Leto - Kiffeuse (w/ Aya Nakamura),25,54,90000,+14028,604062,1980813,,fr
+92,+23,Ninho - Zipette,1217,3,89447,+14095,612825,91742281,,fr
+93,-1,Lagui - DÃ©gun,76,20,89093,+7433,593217,8326969,,fr
+94,+2,Rim'K - Air Max (w/ Ninho),1050,1,88918,+8034,598495,86647321,,fr
+95,+13,"HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra NatÃ©)",171,31,88906,+11876,629659,16954267,,fr
+96,+25,Dua Lipa - Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI),29,69,88396,+16129,568687,2289586,,fr
+97,+5,Werenoi - Poney,620,4,87884,+8998,603381,75105353,,fr
+98,-47,The Ronettes - Sleigh Ride,115,6,87747,-19492,613247,12973431,,fr
+99,+7,Tame Impala - Dracula - JENNIE Remix (w/ JENNIE),293,17,87630,+10198,608239,35945307,,fr
+100,-10,PNL - Menace,276,8,86891,+4999,583406,27196711,,fr
+101,-1,Rambo goyard - B.M.S (by my side),347,2,86811,+7586,588227,69320916,,fr
+102,+5,Bigflo & Oli - Picasso,221,42,86786,+9658,597279,19468676,,fr
+103,-9,HOUZ - MACAN GTS (w/ Lagui),15,93,86765,+5676,587618,1127508,,fr
+104,-16,Aya Nakamura - La machine,225,19,86589,+3354,581858,14355917,,fr
+105,+7,Mous-K - Criminel (w/ SDM),18,35,86284,+10456,676094,1898743,,fr
+106,-9,Jok'air - Bonbon Ã  la menthe (w/ Mallaury),579,41,86034,+5250,568297,46144693,,fr
+107,+6,Meryl - Coco Chanel (w/ Eva),389,16,85864,+10289,601771,48123695,,fr
+108,-15,Guy2Bezbar - Je pense Ã  toi,262,19,85401,+4126,573562,26010963,,fr
+109,-8,Werenoi - Jamal,525,20,85371,+6361,583577,53566063,,fr
+110,-47,Dean Martin - Let It Snow! Let It Snow! Let It Snow!,169,3,84855,-15391,520730,19428895,,fr
+111,-6,La Rvfleuze - PROMENADE (w/ Koba LaD),265,4,83944,+5770,571590,25481334,,fr
+112,+18,Teddy Swims - Mr. Know It All,176,66,83863,+13073,580476,14325625,,fr
+113,+9,Bosh - Solitaire,109,53,83652,+11485,225929,6030426,,fr
+114,+27,Bouss - Tout dÃ©ballÃ©,9,107,83011,+15409,529879,660130,,fr
+115,-4,RnBoi - MON BÃBÃ,424,1,82934,+7013,543944,117312279,,fr
+116,+8,Season 25 - Shotta's.,43,54,82875,+10739,547520,3457653,,fr
+117,-18,Ninho - Elle m'a eu,425,5,81981,+2526,590763,26881631,,fr
+118,+8,Ninho - LES DIAMANTS DE BOKASSA (w/ Tiakola),347,3,81086,+9511,569459,46632837,,fr
+119,-2,Bouss - Printemps,405,52,80887,+6426,452739,30154040,,fr
+120,+7,Eddy de Pretto - sous influence,52,91,80852,+9394,571528,3707361,,fr
+121,+31,Damso - Pa Pa Paw (w/ SARAH SEY),571,5,80473,+14552,524297,70138890,,fr
+122,+48,Le Crime - Red Flag (w/ GIMS),4,53,80176,+16869,337304,337304,,fr
+123,-5,Ruthee - Zoblazo,50,80,79935,+6425,542714,3810347,,fr
+124,+8,Franglish - GÃ©nÃ©ration impolie (w/ KeBlack),429,3,79232,+9343,511843,75108718,,fr
+125,-2,Djaksparo - Pangor (Swalalala),110,30,78658,+6498,542546,11480564,,fr
+126,-1,La Rvfleuze - PARLU,270,4,78514,+6899,529998,37134730,,fr
+127,+24,RnBoi - ELLE VOULAIT,269,1,77680,+11756,500382,47662021,,fr
+128,-14,PNL - La misÃ¨re est si belle,1417,14,77651,+2229,550872,96460303,,fr
+129,+6,The Neighbourhood - Sweater Weather,772,24,77526,+8356,504799,53855195,,fr
+130,+14,ADÃLA - Ain't In LA,85,110,77521,+10484,531441,5839543,,fr
+131,+3,HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR)),291,8,76877,+7533,555222,43219879,,fr
+132,-16,L2B - CYBERTESLA,74,12,75944,+725,562675,9054157,,fr
+133,=,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1720,8,75850,+6130,545211,143583346,,fr
+134,-60,Michael BublÃ© - Holly Jolly Christmas,104,4,75767,-15731,345404,10726238,,fr
+135,-54,Kelly Clarkson - Underneath the Tree,48,18,75508,-12132,407692,5039895,,fr
+136,-5,Kim - Love & LovÃ© (w/ Gazo),244,36,74957,+4681,434019,17623723,,fr
+137,+11,PLK - Tu dors ?,284,9,74716,+8073,502317,34035520,,fr
+138,+4,TLC - No Scrubs,114,55,74660,+7073,515140,8890155,,fr
+139,+20,Aya Nakamura - RÃ©ponds,82,101,74639,+9550,489228,5525706,,fr
+140,+9,Jul - J'oublie tout,1265,21,74578,+8074,502289,94093926,,fr
+141,+6,Dominic Fike - Babydoll,323,15,74270,+7520,495648,39893330,,fr
+142,+1,Niska - Chasse Ã  l'homme,520,9,74188,+6788,499875,30216494,,fr
+143,+7,Ninho - Mood,171,10,74144,+7829,495005,16251478,,fr
+144,+1,P!nk - Just Give Me a Reason (w/ Nate Ruess),71,98,74098,+7241,507606,4854328,,fr
+145,-6,Timar - EXPLICIT 69,105,70,73885,+5956,497379,7474981,,fr
+146,-8,"TRIANGLE DES BERMUDES - Mopao aye (w/ MC YOSHI, Mauvais djo, Kokosvoice)",204,25,73816,+5197,508416,21500203,,fr
+147,+16,Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI),28,20,73641,+9439,532959,2908050,,fr
+148,+10,Bouss - Maniac,16,62,73585,+8457,569647,1311547,,fr
+149,-12,GIMS - PARISIENNE (w/ La Mano 1.9),501,1,73371,+4627,422721,125206100,,fr
+150,RE,Bouss - Nowhere 2,130,51,72896,,419922,10277180,,fr
+151,+2,"TRIANGLE DES BERMUDES - Balek (w/ Aya Nakamura, MC YOSHI, Mauvais djo, Kokosvoice)",259,19,72615,+6870,492113,30479534,,fr
+152,+13,Werenoi - Solitaire,1283,13,72379,+8250,477207,123931543,,fr
+153,+39,SIENNA SPIRO - The End Of The World,2,153,71974,+13230,130718,130718,,fr
+154,+39,SCH - RomanÃ©e-Conti,12,8,71618,+13045,676447,1350457,,fr
+155,+7,Booba - 92i veyron,1052,9,71570,+7170,418741,56389206,,fr
+156,+23,Tove Lo - des fleurs x stromae (w/ Stromae),137,88,71504,+10251,492769,9923955,,fr
+157,+3,Ravyn Lenae - Love Me Not,586,31,71501,+6778,489211,59262457,,fr
+158,+14,TKS 2G - Nikki,10,154,71216,+8224,479024,666917,,fr
+159,+28,SIENNA SPIRO - Great Expectation,25,131,70864,+11209,480909,1584825,,fr
+160,-24,Lagui - Gros cave (w/ Niaks),125,57,70604,+1444,505701,10394389,,fr
+161,+14,Werenoi - Laboratoire,1319,7,70563,+8518,490873,161806889,,fr
+162,+26,Mosimann - Soon (w/ GaÃ«tan Roussel),80,90,70421,+10884,484112,5643594,,fr
+163,+10,PNL - Hasta la vista,690,6,69853,+6877,476071,48007211,,fr
+164,-60,Djadja & Dinaz - DÃ©stabilisÃ©,257,12,69431,-8757,532625,12188131,,fr
+165,-8,"Jok'air - Nos souvenirs (w/ Chilla, Yseult)",370,52,69210,+3830,474572,28267983,,fr
+166,+2,Zed - Wetin Day,54,20,69163,+5724,475288,5189006,,fr
+167,-3,Lagui - CIRO,97,129,69157,+5009,458049,6353851,,fr
+168,-22,Michael Jackson - Billie Jean,327,4,69117,+2364,487520,34986261,,fr
+169,-3,Booba - Scarface,207,69,69035,+5064,405420,13212950,,fr
+170,+1,Free-B - On M'appelle (w/ Merveille),21,93,69021,+5782,494658,1560392,,fr
+171,-10,Damso - Î. Dieu ne ment jamais,1403,6,69017,+4540,392750,106177347,,fr
+172,-3,Bello&Dallas - Belvedere,122,14,69000,+5577,468377,13476126,,fr
+173,+4,Tom Odell - Another Love,2125,15,68870,+7202,473766,160154255,,fr
+174,-18,Youssoupha - On se connaÃ®t (w/ Ayna),555,63,68791,+3277,417083,36156920,,fr
+175,-56,Ariana Grande - Santa Tell Me,161,6,68745,-4624,294929,10685820,,fr
+176,-22,Bleu Soleil - Soleil Bleu (w/ LUIZA),547,2,68547,+2843,466914,93784990,,fr
+177,-1,R2 - RUINART,549,1,68479,+6445,335118,115428000,,fr
+178,+21,Ariana Grande - hate that i made you love me,206,14,67601,+10136,457170,18489211,,fr
+179,RE,"DJ Goja - Mi Chico - Official - Jason Derulo x Melody (w/ Jason Derulo, Melody)",140,39,66987,,403174,12447238,,fr
+180,+2,Booba - Dolce Camara (w/ SDM),1041,2,66831,+6511,464948,140103358,,fr
+181,RE,AdÃ¨le Castillon - Sdk,29,94,66578,,346112,2086139,,fr
+182,RE,Rsko - Chambre d'hÃ´tel (w/ Mauvais djo),3,62,66343,,246748,246748,,fr
+183,+7,Ninho - Goutte d'eau,1068,3,66097,+6906,476362,84256145,,fr
+184,RE,Ninho - Malcolm,63,111,65675,,413007,3334740,,fr
+185,+9,Alex Warren - Ordinary,619,10,65643,+7192,448415,83822937,,fr
+186,+5,RnBoi - AVEC MOI (w/ Nono La Grinta),315,4,65139,+6153,380997,53871424,,fr
+187,-3,"TRIANGLE DES BERMUDES - Nao entende (w/ Francis Mercier, MC YOSHI, Mauvais djo, Kokosvoice)",35,122,65087,+5122,399138,2246252,,fr
+188,-10,SaÃ¯f - Le taf du loup,132,57,65061,+3563,191501,10792543,,fr
+189,=,Meryl - Shatta Confessions (w/ N'Ken),498,22,64448,+5046,459682,46389240,,fr
+190,-10,PLK - Sex Model (w/ Theodora),305,3,64285,+3057,460995,44119498,,fr
+191,-5,Werenoi - Pyramide (w/ Damso),943,1,64218,+4454,383005,92297590,,fr
+192,RE,Jul - Ma prÃ©fÃ©rÃ©e (w/ J Balvin),31,14,63616,,413307,2718911,,fr
+193,-19,TeddyBear - Le Plus Beau,74,68,63358,+609,344788,5361494,,fr
+194,RE,Soolking - Tour du monde (w/ L2B),469,5,63345,,131015,69532660,,fr
+195,RE,GENER8ION - STORM II (w/ Yung Lean),83,65,63205,,392803,6461567,,fr
+196,RE,"Justice - My Only Vice (w/ The Weeknd, Grand Theft Auto VI)",9,37,63153,,353164,741533,,fr
+197,RE,BEN plg - Histoire sans fin (w/ MATHILDE),92,15,62808,,249860,7199146,,fr
+198,RE,Benson Boone - Beautiful Things,970,1,62628,,62628,138940885,,fr
+199,-79,Bobby Helms - Jingle Bell Rock,102,5,62600,-10051,220313,10150484,,fr
+200,RE,Vegedream - Tu m'as menti,105,42,62521,,62521,8828614,,fr
