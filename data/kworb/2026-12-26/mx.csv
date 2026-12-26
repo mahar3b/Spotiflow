@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,Neton Vega - Olimpo (w/ Fuerza Regida),63,1,1715678,+44155,11954896,81807463,,mx
+2,=,Rey Quinto - ATRAVESAO (w/ Peso Pluma),35,2,1534877,+66950,10368946,42930050,,mx
+3,=,"Natanael Cano - DMX - Olivia La Flaka 2 (w/ Tito Double P, Victor Mendivil, Ovi)",7,3,1337093,+25395,8117346,8117346,,mx
+4,=,Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI),77,1,1303352,+44570,8737927,97585201,,mx
+5,=,Fuerza Regida - Es de Tejas,21,4,1233076,+76635,7860376,19535851,,mx
+6,=,Fuerza Regida - La Noche Perfecta (w/ Neton Vega),21,3,1019374,+54472,7537260,21769796,,mx
+7,=,"Natanael Cano - OLIVIA LA FLAKA (w/ Tito Double P, Victor Mendivil, Ovi)",91,1,960616,+23141,6601458,94573872,,mx
+8,=,Omar Camacho - King of Watches,206,5,912326,+17028,6256388,127395173,,mx
+9,=,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",137,1,910650,+29609,5962700,177710201,,mx
+10,=,Neton Vega - RIKI,140,1,833250,+63328,5481521,141397179,,mx
+11,+83,Mariah Carey - All I Want for Christmas Is You,218,4,816423,+485343,2575158,45817441,,mx
+12,=,ValentÃ­n Elizalde - Volvere A Amar,37,12,813676,+126995,3153653,15175716,,mx
+13,+73,Wham! - Last Christmas,129,6,799708,+448049,2541417,32869268,,mx
+14,-3,LOS DOS DE TAMAULIPAS - AyÃºdame,270,2,719246,+23246,4829425,199837291,,mx
+15,+1,"Moy Bobadilla - Tus Mentiras (En Vivo) (w/ Grupo Firme, Max Peraza)",372,10,702995,+49660,4646378,175892435,,mx
+16,-2,Junior H - DEMENCIA (w/ Gael Valenzuela),315,4,694749,+26039,4765470,196807028,,mx
+17,=,Fuerza Regida - caperuza,602,11,688484,+46368,4162195,286189238,,mx
+18,-3,Rey Quinto - INCREIBLE (w/ Tito Double P),31,10,683544,+20784,4870735,18361397,,mx
+19,-6,Neton Vega - Pvta Luna,453,1,682668,+13380,4609295,382531626,,mx
+20,+145,Luis Miguel - Santa Claus LlegÃ³ a La Ciudad,71,1,670077,+412722,1149253,21002002,,mx
+21,=,Fuerza Regida - Marlboro Rojo,602,1,664804,+51707,3848158,550420557,,mx
+22,-3,Victor Mendivil - FES (w/ Omar Camacho),63,6,661369,+41697,4370004,34663758,,mx
+23,-5,"El Bogueto - Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",186,4,636815,+3072,4082146,96998223,,mx
+24,-1,Peso Pluma - daÃ±o (w/ Tito Double P),364,1,626606,+40387,3710724,313789365,,mx
+25,-1,Neton Vega - Nalguita y Teta,269,1,596014,+13524,4276142,267852936,,mx
+26,-4,Omar Camacho - 2+2 (w/ Victor Mendivil),549,1,588864,-1655,3965900,427538387,,mx
+27,-7,Barbas - DÃ³nde estÃ¡s (w/ Omar Camacho),108,12,584602,-29855,4536041,47258848,,mx
+28,-3,Oscar Maydon - Tu Boda (w/ Fuerza Regida),819,1,575869,+20747,3819605,648995834,,mx
+29,-3,Lenin RamÃ­rez - Polvo Rosita,333,4,557364,+4026,4019942,177621605,,mx
+30,-2,La Arrolladora Banda El LimÃ³n De Rene Camacho - El Final De Nuestra Historia,1325,11,555880,+21643,3676943,487799195,,mx
+31,RE,Bobby Helms - Jingle Bell Rock,27,10,543940,,543940,7781664,,mx
+32,-5,Lenin RamÃ­rez - Todo Lo Fue,345,2,540180,-11201,4372324,281151748,,mx
+33,-4,Fuerza Regida - TU SANCHO,602,1,539784,+5941,3698785,574331121,,mx
+34,RE,JosÃ© Feliciano - Feliz Navidad,32,3,534617,,534617,9423079,,mx
+35,-1,"EON - NI TAN SANTX (w/ Neton Vega, De La Rose, L Prince)",77,21,534602,+39052,3282697,28818666,,mx
+36,-4,Victor Mendivil - Cansada (w/ Victoria Mendivil),63,4,531786,+26404,3461847,40195752,,mx
+37,-2,Moy Bobadilla - CorazÃ³n,185,35,530710,+36701,2365371,43694850,,mx
+38,-2,Fuerza Regida - COQUETA (w/ Grupo Frontera),735,11,529035,+40056,3393241,389442094,,mx
+39,-9,Anuel AA - Vuelve,23,30,519845,+5681,3415834,8201085,,mx
+40,+14,El Chapo De Sinaloa - La Noche Perfecta,9,40,511019,+97756,2426678,2997498,,mx
+41,-10,Calle 24 - Noche Perfecta (w/ Fuerza Regida),257,4,508358,-3435,3542326,129167871,,mx
+42,-1,Clave Especial - MAÃA,46,10,508241,+54861,2706275,20828984,,mx
+43,RE,"Yuri - Ven A Cantar (w/ Tatiana, Arianna, Denise De Kalafe, Mijares, Pandora, Daniela Romo, Hernaldo Zuniga, Oscar Athie)",18,14,506600,,506600,6737050,,mx
+44,+5,Grupo Firme - El Beneficio De La Duda,940,4,496966,+66918,2790329,319036251,,mx
+45,-7,El Rabbanito - Dandy Hats,148,4,489623,+11233,3516098,86614477,,mx
+46,-13,Aitana - SUPERESTRELLA,298,3,486324,-16992,3246149,151801542,,mx
+47,+3,"Neton Vega - INSTA FAMOSA ""La Bonita & La Placosa"" (w/ Michelle Gomez)",5,47,479218,+50640,1637449,1637449,,mx
+48,-8,"Calle 24 - Que Onda (w/ Chino Pacas, Fuerza Regida)",1209,1,476753,+14807,3221383,750147276,,mx
+49,-2,Victor Mendivil - Beretta (w/ Tito Double P),63,14,472580,+35777,2691472,21786769,,mx
+50,+1,Emmanuel Cortes - Amor,911,10,471469,+45313,3066598,373075479,,mx
+51,-12,Victor Mendivil - NiÃ±a Mafia,63,22,468468,-739,3175507,23756737,,mx
+52,-7,Grupo Frontera - EL AMOR DE SU VIDA (w/ Grupo Firme),1234,5,466576,+27170,3025165,608700304,,mx
+53,RE,"Luis Miguel - Navidad, Navidad",33,2,466271,,466271,7287933,,mx
+54,-10,Danny Ocean - Me RehÃºso,3524,1,462738,+16031,2704011,787290682,,mx
+55,+3,Pancho Barraza - Mi Enemigo El Amor,485,55,461737,+51938,2390846,44060943,,mx
+56,-8,Fuerza Regida - Sentimental,21,18,460406,+30068,3369728,10436926,,mx
+57,+7,Cardenales De Nuevo LeÃ³n - Que Nadie Sepa (w/ Los Carnales de Nuevo LeÃ³n),118,17,459540,+60842,2699313,41045664,,mx
+58,RE,Brenda Lee - Rockin' Around The Christmas Tree,20,23,457170,,457170,6117955,,mx
+59,-13,Omar Camacho - Ohtani,7,46,457061,+18309,2586100,2586100,,mx
+60,-23,Wicked Outside - PAYDAY (w/ Victor Mendivil),7,30,455197,-30005,2636406,2636406,,mx
+61,-19,"Omar Camacho - 4x4 (w/ Victor Mendivil, Angel Almaguer, $HUPE)",343,4,442170,-7626,3210243,189784269,,mx
+62,-19,Omar Camacho - La Ciudad del Sol (w/ Oscar Maydon),490,9,441191,-7627,3201883,221090316,,mx
+63,-10,Fuerza Regida - Por Mujeres CÃ³mo TÃº,20,16,437536,+21156,3175480,10222208,,mx
+64,-2,RÃ©gulo Molina - Bapesta (w/ Jorsshh),27,60,435372,+33101,2567270,7993605,,mx
+65,-8,Junior H - Y LLORO,1176,3,435153,+25221,2768963,727034185,,mx
+66,RE,Denise De Kalafe - Arre Borriquito,17,15,426349,,426349,5662924,,mx
+67,-8,Eden MuÃ±oz - La Magia de Conectar,57,43,426111,+17638,2629260,18185765,,mx
+68,-2,Bobby Pulido - Desvelado,1088,23,425411,+31831,2766954,220083617,,mx
+69,-17,Chuyin - PUES YA NI PEDO (w/ Fuerza Regida),231,26,424529,-1218,2900287,85895968,,mx
+70,RE,Grupo Exterminador - El Baile De Santa Clos,6,25,423797,,423797,2294355,,mx
+71,-4,Colmillo NorteÃ±o - SueÃ±o Guajiro,225,31,421588,+31066,2413954,58049539,,mx
+72,+3,Edicion Especial - Si Es Posible,172,43,421238,+48702,2243743,42669362,,mx
+73,-17,Herencia De Grandes - Ya Borracho,409,2,420237,+8402,2994417,285385165,,mx
+74,=,Grupo Firme - Amor De Antes (w/ Herencia De Grandes),77,56,419698,+46918,2579801,21779017,,mx
+75,RE,Pandora - Los Peces En El Rio,19,21,418963,,418963,5444722,,mx
+76,RE,Los Bukis - Navidad Sin Ti,10,22,416598,,416598,3293236,,mx
+77,-22,Hermanos Espinoza - FREESTYLE,251,23,413886,+935,2925186,90812319,,mx
+78,-17,Fuerza Regida - EXCESOS,901,14,408648,+5690,3181782,318868156,,mx
+79,+12,Cardenales De Nuevo LeÃ³n - Belleza De Cantina,2186,19,406353,+68231,2291448,422581303,,mx
+80,-2,Banda MS de Sergio LizÃ¡rraga - A Lo Mejor,932,48,406228,+42756,2523630,114759871,,mx
+81,-16,Natanael Cano - Mar Azul,119,6,399953,+5935,2938748,63322582,,mx
+82,+7,"Los Yes Yes - El DueÃ±o De Tu Amor By Los Jrs (w/ Sonido Los Jrs Oficial, Rolandos Show, Los Jrs)",27,55,394583,+53943,2486954,7737406,,mx
+83,-11,Sandro Malandro - DÃ³nde AndarÃ¡s 2,4,72,391917,+15756,1336111,1336111,,mx
+84,-21,Alfredo Olivas - El Precio De La Soledad,1557,21,391869,-7567,3284881,501878377,,mx
+85,-16,Los Vaguens - California,34,58,389180,+5069,2489329,9647384,,mx
+86,RE,Kelly Clarkson - Underneath the Tree,13,47,388869,,388869,3595011,,mx
+87,-17,Gabito Ballesteros - 7 DÃAS (w/ Tito Double P),424,13,386797,+4343,2238040,143040116,,mx
+88,-11,Peso Pluma - tu con el (w/ Tito Double P),364,9,385959,+21553,2068571,174224749,,mx
+89,-18,LATIN MAFIA - Te Estoy Correteando (w/ Fred again..),146,3,385407,+4285,2554081,89289678,,mx
+90,RE,Andy Williams - It's the Most Wonderful Time of the Year,15,43,385379,,385379,4550239,,mx
+91,RE,Yuri - Campana Sobre Campana,17,24,385160,,385160,5207708,,mx
+92,RE,La Rondallita - El Burrito de Belen,11,39,384555,,384555,3473472,,mx
+93,-33,"Marc SeguÃ­ - Tiroteo - Remix (w/ Rauw Alejandro, Pol Granch)",1299,10,383840,-22691,2499127,359627023,,mx
+94,-11,LOS DOS DE TAMAULIPAS - Gastando Verdes,159,60,382755,+26462,2304204,39418961,,mx
+95,+9,Moy Bobadilla - Mi Talisman (En Vivo),37,95,381794,+61975,1745881,8485012,,mx
+96,-12,Tito Double P - POR SUS BESOS,532,1,381782,+25785,2366874,343374667,,mx
+97,-17,Tito Double P - NADIE,745,2,380357,+21030,2068348,406857323,,mx
+98,-16,Eley Romero - Que Se Siente (w/ Adrian L Santos),105,29,379784,+22584,2411507,32000087,,mx
+99,-26,Junior H - LAS NOCHES,571,11,378191,+2425,2708854,240282958,,mx
+100,-19,Victor Mendivil - GanÃ© (w/ Gabito Ballesteros),197,13,377412,+18564,2640060,87045220,,mx
+101,-16,Bad Bunny - BAILE INoLVIDABLE,719,1,375209,+19323,2434711,400715625,,mx
+102,-5,Espinoza Paz - Lo Intentamos,172,64,374779,+48990,2018041,42000016,,mx
+103,-24,Calle 24 - TÃXICOS,251,40,374587,+11463,2472255,84158578,,mx
+104,-36,"Jorsshh - Taco El Flaco (w/ Luis R Conriquez, Neton Vega)",118,41,374204,-10065,2884964,34675457,,mx
+105,-29,Victor Mendivil - Cereza,63,41,369066,+175,2588368,21534991,,mx
+106,-10,La Arrolladora Banda El LimÃ³n De Rene Camacho - Mi Segunda Vida,1309,27,368291,+41293,1975167,244436215,,mx
+107,-15,Bad Bunny - DtMF,719,1,360038,+24731,2192580,421153937,,mx
+108,RE,Ariana Grande - Santa Tell Me,44,29,355613,,355613,4719899,,mx
+109,-11,Grupo Firme - Al Final Del DÃ­a,149,69,355272,+30531,1993238,36010820,,mx
+110,-22,El Rabbanito - La Formula,188,7,353286,+5689,2259493,91702290,,mx
+111,-24,Junior H - MIENTRAS DUERMES,775,6,352528,+3781,2367612,391342267,,mx
+112,-7,Natanael Cano - Perlas Negras (w/ Gabito Ballesteros),537,1,349134,+31743,2098507,355100953,,mx
+113,RE,Los Mier - Hoy Vi a Santa Claus Besar a MamÃ¡,4,61,347435,,347435,1346938,,mx
+114,-15,Emi Blue - LOBA,56,91,346803,+22373,2168949,14355186,,mx
+115,RE,Sia - Snowman,54,87,346445,,346445,6713584,,mx
+116,-14,"Los Ãngeles Azules - Amor A Primera Vista (w/ Belinda, Lalo Ebratt, Horacio Palencia)",975,7,345980,+24268,2184842,155251712,,mx
+117,-17,Emi Blue - Dr. Doctor (w/ Dani Flow),55,76,345408,+22168,2227997,14757418,,mx
+118,-7,Junior H - TRES BOTELLAS,1141,21,344091,+34235,1914876,372887877,,mx
+119,-29,Junior H - PIÃNSALO,910,9,343137,+3918,2254336,428897942,,mx
+120,-13,Bobby Pulido - Se MuriÃ³ De Amor,130,33,341689,+25950,2334602,33162769,,mx
+121,-28,Omar Camacho - Dreamer Hats,39,22,339530,+8167,2208132,13463907,,mx
+122,-3,Rauw Alejandro - Aquel Nap ZzZz,91,61,337685,+41967,633403,14370943,,mx
+123,-20,El Bogueto - Cuando No Era Cantante (w/ Yung Beef),723,1,335988,+15096,2211544,406072355,,mx
+124,-2,"La Adictiva - DespuÃ©s de Ti, Â¿QuiÃ©n?",1323,13,335121,+41371,1909945,221862434,,mx
+125,+4,Espinoza Paz - El PrÃ³ximo Viernes,85,90,334087,+45368,1849344,20173226,,mx
+126,-25,Peso Pluma - dopamina (w/ Tito Double P),364,1,330245,+7082,2144462,279418254,,mx
+127,-6,Banda Clave Nueva - CuÃ¡l AdiÃ³s,258,65,327374,+32492,1899698,61790379,,mx
+128,+8,Conjunto Primavera - Actos De Un Tonto,120,110,326712,+45616,1053639,27020933,,mx
+129,-12,La La Love You - El Fin del Mundo (w/ Axolotes Mexicanos),234,9,323217,+24567,2153398,89182817,,mx
+130,-6,Eden MuÃ±oz - Como En Los Viejos Tiempos,447,52,322600,+31066,2053669,120282129,,mx
+131,RE,Michael BublÃ© - Holly Jolly Christmas,19,60,320983,,320983,3293058,,mx
+132,-24,Kane Rodriguez - Filoso (w/ Luis R Conriquez),27,84,318902,+3928,2169386,6933468,,mx
+133,-27,Fuerza Regida - ANSIEDAD,602,6,317497,+1189,2275973,356084049,,mx
+134,-22,Peso Pluma - 7-3 (w/ Tito Double P),364,2,316872,+7113,1937741,224520388,,mx
+135,+14,Miranda! - Tu Misterioso Alguien,47,104,315632,+47502,583762,10253381,,mx
+136,+10,Grupo Mojado - Piensa En MÃ­,8,136,314306,+44827,583785,1730791,,mx
+137,-10,Los Alegres Del Barranco - El Del Palenque,325,22,313964,+24805,1553448,89928906,,mx
+138,-43,JÃ³sean Log - Doma,284,9,313621,-14039,2383346,119253429,,mx
+139,-25,Jimmy Guzman - Gramos,63,58,313554,+8747,2080253,18397018,,mx
+140,-14,Fuerza Regida - Y Todo Para QuÃ©,21,16,313348,+22776,2347007,9331597,,mx
+141,-28,"La Obsesion - Chichabeba (w/ Yeyo, Novato El Flow, Viglezz)",120,67,313292,+3732,1983579,33015529,,mx
+142,-17,Oscar Maydon - Amigos? No. (w/ Neton Vega),558,4,312690,+21548,603832,278511799,,mx
+143,+38,Joan Sebastian - Un Idiota,20,53,312020,+62300,561740,3150561,,mx
+144,-6,Tito Double P - DOS DÃAS (w/ Peso Pluma),851,2,311636,+35939,1762487,554735512,,mx
+145,-35,KAROL G - Coleccionando Heridas (w/ Marco Antonio SolÃ­s),553,23,311429,-1655,2284798,176386657,,mx
+146,-26,Bad Bunny - EoO,719,7,309587,+13949,1965837,322965984,,mx
+147,RE,The Ronettes - Sleigh Ride,8,81,309445,,309445,2059138,,mx
+148,-4,Moy Bobadilla - Se Fue - En Vivo,3,144,307322,+36425,809217,809217,,mx
+149,RE,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,28,25,307318,,307318,3970598,,mx
+150,-41,KAROL G - Si Antes Te Hubiera Conocido,917,2,307068,-7450,2199139,417515396,,mx
+151,-11,La Arrolladora Banda El LimÃ³n De Rene Camacho - El Ruido De Tus Zapatos,652,56,304070,+30662,1743211,79572595,,mx
+152,-34,Tainy - MOJABI GHOST (w/ Bad Bunny),964,14,302925,+7115,829978,287865501,,mx
+153,RE,Pesado - A chillar a otra parte,188,50,300642,,300642,43573093,,mx
+154,-38,Fuerza Regida - PERO NO TE ENAMORES,844,27,300106,-3547,2191318,264506276,,mx
+155,+2,Calibre 50 - Si Te Pudiera Mentir,1227,2,298493,+34694,1855375,294210447,,mx
+156,-17,CarÃ­n LeÃ³n - Que Vuelvas (w/ Grupo Frontera),1142,2,297868,+24159,2112238,562487467,,mx
+157,-27,Peso Pluma - HOLLYWOOD (w/ Estevan Plazola),917,14,297438,+10055,1993026,431916368,,mx
+158,-15,Fuerza Regida - ME JALO (w/ Grupo Frontera),730,5,293350,+22391,1903470,352227805,,mx
+159,+26,Los Socios Del Ritmo - Llorar,40,41,293312,+45306,541318,9350751,,mx
+160,-45,Chuyin - PUES QUE LE HAGO ?,353,10,290528,-13431,2088357,153733904,,mx
+161,-26,Fuerza Regida - CHAVALITAS,559,1,290484,+8207,1865124,296987640,,mx
+162,-3,Natanael Cano - Madonna (w/ Oscar Maydon),1018,1,288617,+25865,1528467,657134930,,mx
+163,-26,"Peso Pluma - chiclona (w/ Tito Double P, LENCHO)",301,3,287643,+7479,1844319,146062970,,mx
+164,-22,Calle 24 - SUIZA,606,2,287558,+15309,1844201,339787740,,mx
+165,-37,La Santa Grifa - Table Dance (w/ Chino El Don),150,11,287000,-1990,1907912,58634543,,mx
+166,RE,Juana - Mi Burrito Sabanero (w/ Canticuentos),3,76,286930,,286930,983922,,mx
+167,+6,Gerardo Ortiz - Amor Confuso,2,167,286375,+33588,539162,539162,,mx
+168,-6,Neton Vega - Morena (w/ Peso Pluma),679,1,286061,+24917,1773105,439845951,,mx
+169,-46,Grupo Feroz - Condenados,128,30,285738,-6742,2263216,43873656,,mx
+170,-36,JuliÃ³n Ãlvarez y su NorteÃ±o Banda - Regalo De Dios,1092,3,284594,+1436,2249741,557998693,,mx
+171,-38,"Luis R Conriquez - Chula Vente (w/ Fuerza Regida, Neton Vega)",518,2,283633,-749,2073919,253244761,,mx
+172,RE,Conjunto Primavera - Necesito Decirte,32,127,283426,,283426,6959619,,mx
+173,+16,Grupo CaÃ±averal De Humberto PabÃ³n - Tiene Espinas el Rosal,165,49,283018,+37155,528881,36104165,,mx
+174,-43,rusowsky - neo roneo (w/ LATIN MAFIA),151,29,282374,-4631,1920720,48485883,,mx
+175,-28,Kane Rodriguez - SE VOLVIERON LOCOS,278,41,279276,+9926,1537139,73551839,,mx
+176,-44,Plan B - Es un Secreto,1707,28,278275,-7549,1998502,505797761,,mx
+177,NEW,Herencia De Grandes - En Tu Mente,1,177,276447,,276447,276447,,mx
+178,-11,ValentÃ­n Elizalde - Ebrio De Amor,6,167,275183,+18678,531688,1389499,,mx
+179,RE,Los Angeles De Charly - Me VolvÃ­ A Acordar De Ti,12,112,275167,,275167,2928280,,mx
+180,-20,Junior H - Extssy Model,1535,18,274841,+13074,1854608,575508225,,mx
+181,RE,Mi Banda El Mexicano - Ramito De Violetas,956,12,274633,,274633,134576513,,mx
+182,+6,El Rabbanito - Cheers (w/ Codiciado),3,182,274261,+28181,727834,727834,,mx
+183,-20,Fuerza Regida - Por Esos Ojos,680,1,273627,+14739,1794713,383144792,,mx
+184,-33,CarÃ­n LeÃ³n - Ese Vato No Te Queda (w/ Gabito Ballesteros),452,4,273128,+6363,765665,175441613,,mx
+185,-44,Virlan Garcia - Mi Entorno,435,6,272491,-680,2189349,200833358,,mx
+186,RE,Jenni Rivera - De Contrabando,6,67,270917,,270917,1732826,,mx
+187,-29,J Balvin - LA CANCIÃN (w/ Bad Bunny),2730,1,269403,+6524,1695370,769381732,,mx
+188,-43,Neton Vega - /90 60 90 (w/ Myke Towers),154,28,269354,-430,1953204,47889358,,mx
+189,-39,Neton Vega - Loco,732,1,267535,+207,2001948,395523614,,mx
+190,RE,Oscar Athie - La Marimorena,15,42,267099,,267099,3564855,,mx
+191,+8,Alfredo Olivas - El Paciente,1902,45,267054,+26629,1470817,333454664,,mx
+192,-38,Alejandro Sanz - Amiga mÃ­a,337,44,266841,+2255,531427,92205825,,mx
+193,-25,Mon Laferte - Tu Falta De Querer,2132,47,266840,+10641,1211250,279638911,,mx
+194,-46,LOS DOS DE TAMAULIPAS - Paciencia,47,83,266605,-1533,1933072,11971280,,mx
+195,-17,Juan Freer - Los SueÃ±os Se Trabajan (w/ Legion RG),86,87,264861,+13417,1806823,21442823,,mx
+196,-40,Belanova - Rosa Pastel,1423,19,264410,+363,528457,444066903,,mx
+197,-26,La Mosca - Para No Verte MÃ¡s,124,79,262999,+8252,974654,25947406,,mx
+198,-43,La Factoria - PerdÃ³name (w/ Eddy Lover),433,62,262281,-2083,1750838,103750799,,mx
+199,RE,ValentÃ­n Elizalde - Vete Ya,427,59,262118,,262118,37008013,,mx
+200,RE,Los Tucanes De Tijuana - Amor PlatÃ³nico,20,107,261644,,261644,4248061,,mx
