@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,Wham! - Last Christmas,634,1,1331838,-2643302,10704567,244690265,,de
+2,+1,Mariah Carey - All I Want for Christmas Is You,619,1,990599,-1970402,8022119,237203953,,de
+3,-1,Shakin' Stevens - Merry Christmas Everyone,452,2,981692,-1992620,7872422,155601340,,de
+4,=,Brenda Lee - Rockin' Around The Christmas Tree,366,1,940561,-1933643,7332622,117463681,,de
+5,=,JosÃ© Feliciano - Feliz Navidad,449,5,849789,-1665147,6430298,109317647,,de
+6,=,Michael BublÃ© - It's Beginning to Look a Lot like Christmas,523,1,843581,-1622038,6334150,140316087,,de
+7,+1,Kelly Clarkson - Underneath the Tree,447,5,797724,-1528190,6173073,125363702,,de
+8,+1,Chris Rea - Driving Home for Christmas - 2019 Remaster,341,3,790021,-1530227,6077851,123787494,,de
+9,+1,Ariana Grande - Santa Tell Me,540,4,782906,-1514194,6140064,143615905,,de
+10,+2,Sia - Snowman,369,4,781244,-1368293,6183099,111569365,,de
+11,-4,Dean Martin - Let It Snow! Let It Snow! Let It Snow!,357,4,771897,-1775430,6100781,110110421,,de
+12,-1,Bobby Helms - Jingle Bell Rock,419,5,743364,-1528671,5768223,108703357,,de
+13,=,John Lennon - Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono),283,6,733500,-1406156,5502761,88432300,,de
+14,=,Melanie Thornton - Wonderful Dream (Holidays Are Coming) - Radio Version,498,4,722545,-1385198,5518837,131800340,,de
+15,=,Paul McCartney - Wonderful Christmastime - Edited Version / Remastered 2011,265,5,643338,-1202441,4595899,82903456,,de
+16,=,Queen - Thank God It's Christmas,39,16,608190,-1131321,4332103,10606458,,de
+17,+3,Ed Sheeran - Merry Christmas (w/ Elton John),226,6,541973,-917706,3791774,63023460,,de
+18,-1,Andy Williams - It's the Most Wonderful Time of the Year,383,10,530550,-1047979,3835225,73203602,,de
+19,=,Bryan Adams - Christmas Time,375,8,523338,-970065,3782612,79970423,,de
+20,+1,Justin Bieber - Mistletoe,360,11,509623,-928288,3779258,82391689,,de
+21,-3,The Ronettes - Sleigh Ride,298,18,501013,-992681,3578804,54138250,,de
+22,=,Band Aid - Do They Know It's Christmas? - 1984 Version,419,5,491311,-921073,3741576,68759332,,de
+23,=,Pentatonix - Hallelujah,400,8,460120,-798038,3252505,73720169,,de
+24,+1,"Kelly Clarkson - Santa, Canât You Hear Me (w/ Ariana Grande)",197,23,418740,-701705,2888351,40295918,,de
+25,-1,Michael BublÃ© - Holly Jolly Christmas,328,16,407932,-780048,2985002,54237826,,de
+26,+2,Britney Spears - My Only Wish (This Year),399,9,391789,-648258,2660737,64255786,,de
+27,=,Elton John - Step Into Christmas,246,14,389438,-655893,2575605,38352481,,de
+28,-2,Dean Martin - Rudolph The Red-Nosed Reindeer,286,20,371126,-713133,2583404,47559918,,de
+29,=,Rolf Zuckowski - In der WeihnachtsbÃ¤ckerei,399,13,366973,-631756,3212413,74003385,,de
+30,=,Gwen Stefani - You Make It Feel Like Christmas (w/ Blake Shelton),264,19,364449,-610925,2400569,40076979,,de
+31,+2,Coldplay - Christmas Lights,333,21,363432,-562778,2394848,50110225,,de
+32,+77,Akim4t4 - Y&Y (sag nochmal),6,32,357321,+61462,1271654,1271654,,de
+33,-2,Jonas Brothers - Like It's Christmas,228,28,354765,-592915,2353340,37588637,,de
+34,+1,Olivia Dean - The Christmas Song,48,33,336922,-551938,2220846,8842880,,de
+35,-3,Darlene Love - Christmas (Baby Please Come Home),162,32,336667,-609536,2307132,21903444,,de
+36,+56,Sampagne - 365,43,1,318925,-55285,3040721,19753468,,de
+37,=,Nat King Cole - The Christmas Song (Merry Christmas To You) - Remastered 1999,31,37,307681,-495882,1943996,4467465,,de
+38,-2,Sarah Connor - Ring Out The Bells,133,30,304788,-505850,1985348,21963018,,de
+39,-5,Mykola Dmytrovych Leontovych - Carol of the Bells (w/ John Williams),194,31,299424,-605818,2238079,27300669,,de
+40,-2,Chuck Berry - Run Rudolph Run - Single Version,76,38,288248,-513824,1843644,11853793,,de
+41,+1,Eagles - Please Come Home for Christmas - Eagles 2013 Remaster,138,35,284195,-465708,1830693,20932813,,de
+42,-2,Frank Sinatra - Jingle Bells - Remastered 1999,181,38,282346,-491919,1805780,26180535,,de
+43,+2,Slade - Merry Xmas Everybody,192,25,279408,-415077,1703212,28963189,,de
+44,-3,Daryl Hall & John Oates - Jingle Bell Rock - Daryl's Version,352,10,277156,-480342,1874354,56102036,,de
+45,-2,The Pogues - Fairytale of New York (w/ Kirsty MacColl),172,35,274658,-445175,1962311,25595045,,de
+46,-7,"Perry Como - It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters, Mitchell Ayres & His Orchestra)",189,23,270292,-511512,1807511,26039486,,de
+47,+2,Katy Perry - Cozy Little Christmas,162,37,263514,-402985,1647271,23360477,,de
+48,=,Ava Max - Christmas Without You,234,21,262017,-404701,1657936,41332572,,de
+49,-3,Meghan Trainor - I'll Be Home,331,25,260069,-413799,1725498,42503660,,de
+50,+1,Ed Sheeran - Under the Tree (from âThat Christmasâ),73,38,257136,-396698,1695193,11742254,,de
+51,+1,Sarah Connor - The Best Side Of Life,282,18,250081,-398073,1617755,37089561,,de
+52,-8,Nat King Cole - Deck The Hall - Remastered 1999,31,39,248256,-457438,1779278,4356422,,de
+53,=,Olivia Rodrigo - take me home (4 christmas),13,53,246735,-381549,1599331,2177553,,de
+54,-4,Band Aid 30 - Do They Know It's Christmas? - 2014,296,17,243511,-422687,1729281,38676818,,de
+55,+62,LACAZETTE - HER (w/ Juju),8,9,238772,-38294,2193714,2653824,,de
+56,-9,Frank Sinatra - Let It Snow! Let It Snow! Let It Snow! (w/ B. Swanson Quartet),224,38,238477,-429266,1527552,26932356,,de
+57,=,OneRepublic - Dear Santa,70,42,235034,-367286,1490315,11743517,,de
+58,-3,Rea Garvey - Happy Christmas,36,48,233744,-380327,1484819,5774757,,de
+59,-1,Wincent Weiss - Jeden Tag Weihnachten,53,40,233677,-368140,1500546,8429139,,de
+60,-1,Eartha Kitt - Santa Baby (w/ Henri RenÃ© and His Orchestra),13,59,223031,-374452,1394763,2118785,,de
+61,-5,Gene Autry - Here Comes Santa Claus (Right Down Santa Claus Lane),101,48,222727,-386156,1411372,14160040,,de
+62,,Wham! - Last Christmas,,,,,,,,de
+63,+1,Taylor Swift - Christmas Tree Farm,109,54,215096,-318085,1372660,15316989,,de
+64,+1,Sia - Santa's Coming for Us,244,28,212892,-311922,1370362,34042350,,de
+65,-3,Frank Sinatra - Have Yourself A Merry Little Christmas - Remastered,61,41,202852,-333416,1273781,8611217,,de
+66,-5,Helene Fischer - FrÃ¶hliche Weihnacht Ã¼berall,109,36,202733,-367234,1347996,16772960,,de
+67,+80,Finn Askew - Music All Over Her Body,22,27,201877,-12195,1499787,3476462,,de
+68,-5,Burl Ives - A Holly Jolly Christmas - Single Version,144,37,201040,-335136,1173044,19497746,,de
+69,-2,Train - Shake up Christmas,102,34,199845,-312500,1265123,14604641,,de
+70,-4,Bing Crosby - Mele Kalikimaka (Merry Christmas) (w/ The Andrews Sisters),38,63,195602,-328216,1172900,5687365,,de
+71,+75,Tate McRae - Housewife,71,1,195359,-19347,1742564,25896677,,de
+72,+84,The Killers - Mr. Brightside,1255,1,193078,-8097,1567037,155214669,,de
+73,-5,Elvis Presley - Blue Christmas,60,68,192906,-308845,1027616,8506709,,de
+74,-1,Cliff Richard - Mistletoe & Wine - 1999 Remaster,12,73,187721,-292704,1226409,1755385,,de
+75,-1,Kylie Minogue - Santa Baby,219,27,187250,-291685,1238743,30013063,,de
+76,-6,Leona Lewis - Winter Wonderland,181,29,185325,-313587,1236409,25777604,,de
+77,-17,Frank Sinatra - Santa Claus Is Comin' to Town,143,24,184932,-400285,1376753,16941159,,de
+78,+56,Jamie Miller - Babydoll,62,5,183361,-53547,1847823,13307010,,de
+79,-8,Mariah Carey - Christmas (Baby Please Come Home),68,71,180867,-307980,1239681,9298710,,de
+80,-11,Justin Bieber - All I Want For Christmas Is You (SuperFestive!) Duet with Mariah Carey (w/ Mariah Carey),36,42,177900,-322158,1270696,5661631,,de
+81,-5,Michael BublÃ© - White Christmas,107,32,177487,-283996,1073402,17322667,,de
+82,-7,"Bruce Springsteen - Santa Claus Is Comin' to Town - Live at C.W. Post College, Greenvale, NY - December 1975",157,15,173597,-292654,1107876,18185975,,de
+83,-6,Leony - Merry Christmas Everyone (w/ VIZE),169,34,172033,-282792,1074835,25987329,,de
+84,-12,Boney M. - Mary's Boy Child / Oh My Lord,154,39,171096,-316443,1231939,19561199,,de
+85,-6,Frankie Goes To Hollywood - The Power Of Love,160,16,168073,-246601,985426,19315567,,de
+86,-6,Wincent Weiss - Beste Zeit im Jahr,44,63,165852,-246439,898203,6724534,,de
+87,-6,Mark Ambor - Run Rudolph Run - Spotify Singles Holiday,30,71,162522,-234135,861941,4515782,,de
+88,-10,Laufey - Winter Wonderland,21,78,161932,-260433,1096601,2840664,,de
+89,+107,Season 25 - Shotta's.,80,2,159298,-3671,1282346,14209549,,de
+90,+83,Helene Fischer - WAS HAST DU MIT MIR GEMACHT,36,1,158301,-26199,1333687,9073177,,de
+91,-9,The Beach Boys - Little Saint Nick - Stereo Version,7,82,157151,-238164,753253,1005271,,de
+92,+2,Ava Max - 1 Wish,24,54,154364,-217518,726835,3908893,,de
+93,-9,Sam Smith - Have Yourself A Merry Little Christmas,241,21,154045,-238546,946082,29708614,,de
+94,+86,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",63,1,153857,-26042,1368831,12896890,,de
+95,-10,Frank Sinatra - Santa Claus Is Coming To Town,25,82,149027,-238413,726271,3506577,,de
+96,+97,Ashe - Stop The Wedding!,98,2,147425,-16743,1369548,16920456,,de
+97,=,Michael BublÃ© - Christmas (Baby Please Come Home),53,55,146787,-215042,1035898,6737033,,de
+98,-12,Ingrid Michaelson - Rockin' Around The Christmas Tree (w/ Grace VanderWaal),152,27,145776,-238716,737575,23841160,,de
+99,-11,Freya Skye - 2000 Miles - Spotify Singles Holiday,5,88,145700,-230762,811342,811342,,de
+100,-11,Nat King Cole - Joy To The World - Remastered 1999,7,89,145322,-230558,708017,969932,,de
+101,-2,Michael BublÃ© - Santa Claus Is Coming to Town,109,58,143972,-197503,587269,10996161,,de
+102,-19,Bing Crosby - The Little Drummer Boy - Remastered 2006,7,83,141287,-253892,723233,967229,,de
+103,-7,Michael BublÃ© - White Christmas (duet with Shania Twain) (w/ Shania Twain),110,19,140119,-225329,691983,10684020,,de
+104,-17,Sabrina Carpenter - A Nonsense Christmas,22,87,138632,-244173,819481,3050490,,de
+105,-7,"Bing Crosby - White Christmas - 1947 Version (w/ Ken Darby Singers, John Scott Trotter & His Orchestra)",32,64,137569,-206472,674303,4829951,,de
+106,-11,Jona Lewie - Stop The Cavalry,86,18,136503,-234202,695034,9454081,,de
+107,-17,Shakin' Stevens - Merry Christmas Everyone - Extended,8,90,135548,-239652,817253,1067755,,de
+108,-8,Sabrina Carpenter - santa doesnât know you like i do,16,94,135461,-197738,570910,2389596,,de
+109,-7,"*NSYNC - Merry Christmas, Happy Holidays",182,14,134642,-196086,744976,22255363,,de
+110,-4,Brenda Lee - Rockin' Around the Christmas Tree - Rerecorded Version,101,27,131480,-177080,627126,10234558,,de
+111,-7,Bing Crosby - Do You Hear What I Hear? - Remastered 2006,12,75,128150,-193837,450137,1511877,,de
+112,+2,Cher - DJ Play A Christmas Song,35,62,127660,-163141,601647,5158134,,de
+113,-20,Stepan Konicek - TÅi OÅÃ­Å¡ky Pro Popelku (Motiv I.) - Ãvod (w/ FilmovÃ½ symfonickÃ½ orchestr),56,64,127627,-245059,685118,7662577,,de
+114,RE,"Bonez MC - CHAMPIONS (w/ RAF Camora, Maxwell)",4,58,125464,,482896,482896,,de
+115,-12,Ariana Grande - Last Christmas,30,103,124642,-204070,568577,3640249,,de
+116,-15,Rolf Zuckowski - Es schneit,153,35,123498,-207547,1114977,19990830,,de
+117,-26,Dean Martin - Winter Wonderland,12,89,122453,-252211,680720,1983291,,de
+118,-2,Liam Payne - All I Want (For Christmas),90,70,120325,-162225,492050,11191729,,de
+119,-14,John Legend - What Christmas Means to Me (w/ Stevie Wonder),5,105,120245,-191153,531798,880315,,de
+120,-7,Leona Lewis - One More Sleep,33,81,120167,-171368,695095,4361756,,de
+121,-13,"Dean Martin - Baby, It's Cold Outside",28,81,118314,-182239,418867,4166126,,de
+122,RE,Temper City - Self Aware,284,2,114292,,837720,53587342,,de
+123,-2,Ronan Keating - It's Only Christmas,49,59,113710,-153111,380531,6677185,,de
+124,-9,Donny Hathaway - This Christmas,6,115,113538,-175370,402446,1177257,,de
+125,-13,"The Drifters - White Christmas (w/ Clyde McPhatter, Bill Pinkney)",20,65,113201,-179763,406165,2938073,,de
+126,RE,Justin Bieber - Beauty And A Beat (w/ Nicki Minaj),258,1,112481,,769394,58126223,,de
+127,+1,Wizzard - I Wish It Could Be Christmas Everyday,40,31,111986,-135872,359844,4793921,,de
+128,RE,P!nk - Just Give Me a Reason (w/ Nate Ruess),126,9,111140,,797429,15627336,,de
+129,-3,Alessia Cara - Make It To Christmas,87,67,108865,-142234,359964,10734987,,de
+130,RE,Katy Perry - The One That Got Away,268,7,107383,,768666,38961118,,de
+131,RE,The Neighbourhood - Sweater Weather,2133,6,107297,,707658,211054030,,de
+132,RE,ADÃLA - Ain't In LA,133,3,107264,,891970,19314025,,de
+133,-26,Tony Bennett - Winter Wonderland,39,69,107262,-194525,409049,5789942,,de
+134,-24,The Jackson 5 - Santa Claus Is Coming To Town,44,34,105789,-189771,492732,4941612,,de
+135,-24,Adolphe Adam - O Holy Night (w/ John Williams),15,105,105462,-188731,399655,2650037,,de
+136,-9,Whitney Houston - One Wish (For Christmas),5,111,105269,-145504,356042,1015337,,de
+137,+3,Kelly Clarkson - Christmas Eve - Bonus Track,30,60,104952,-122853,332757,4484664,,de
+138,-18,Rea Garvey - I Wish You Were Here,2,120,103848,-164396,372092,372092,,de
+139,-20,Michael BublÃ© - Winter Wonderland,35,65,103248,-170874,377370,4642388,,de
+140,-18,Rod Stewart - Winter Wonderland (w/ Michael BublÃ©),13,87,102769,-163462,369000,1861169,,de
+141,-12,The Jackson 5 - I Saw Mommy Kissing Santa Claus,4,129,102580,-144695,349855,781137,,de
+142,RE,Faouzia - UNETHICAL,100,32,102468,,725831,9909387,,de
+143,-19,No Angels - Santa Claus Is Comin' to Town,6,107,102219,-149506,353944,941860,,de
+144,-6,Sia - Candy Cane Lane,6,128,101311,-129639,422504,877984,,de
+145,RE,PAPKE - GAUNA SPORT,108,15,101184,,738950,12606590,,de
+146,-23,"Rolf Zuckowski - SchneeflÃ¶ckchen, WeissrÃ¶ckchen",153,41,100837,-164891,995481,17389930,,de
+147,RE,Ski Aggu - Verschwommen (w/ Ericson),133,2,100742,,758972,19608152,,de
+148,-18,Ella Fitzgerald - Frosty The Snowman,35,73,100504,-144193,345201,4983893,,de
+149,RE,Zara Larsson - Lush Life,997,1,99940,,562104,125591019,,de
+150,-18,Robbie Williams - Can't Stop Christmas,38,76,99324,-138113,336761,5851857,,de
+151,-9,Darlene Love - All Alone on Christmas,3,109,98186,-128054,324426,425699,,de
+152,RE,The Police - Every Breath You Take,775,7,98077,,577981,78102531,,de
+153,RE,Natasha Bedingfield - Pocketful of Sunshine,311,29,97883,,749353,28443545,,de
+154,-19,Bing Crosby - Winter Wonderland - Remastered 2006,2,135,97846,-136037,331729,331729,,de
+155,-14,Ellie Goulding - O Holy Night,36,51,97584,-129927,325095,4665851,,de
+156,-23,"Mariah Carey - Oh Santa! (w/ Ariana Grande, Jennifer Hudson)",53,56,97290,-139775,334355,7387689,,de
+157,RE,Shakira - Dai Dai (w/ Burna Boy),220,1,96770,,659502,51761338,,de
+158,RE,sombr - back to friends,641,3,96707,,630327,100553095,,de
+159,-9,Michael BublÃ© - The Christmas Sweater,18,104,96143,-116248,308534,2424098,,de
+160,-17,Meghan Trainor - Gifts For Me,4,143,95799,-128318,319916,620536,,de
+161,RE,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",95,8,94695,,766764,12525438,,de
+162,-17,Ella Henderson - Blame It On The Mistletoe (w/ AJ Mitchell),42,77,94345,-123217,311907,5803375,,de
+163,-24,Vanessa Mai - Schneemann,14,68,94131,-136801,325063,2316282,,de
+164,-27,Sarah Connor - Christmas In My Heart,94,57,93247,-137969,324463,11451630,,de
+165,-17,Lukas Graham - HERE (For Christmas),40,72,92665,-121201,306531,5397660,,de
+166,RE,Michael Jackson - Billie Jean,559,2,91490,,540196,66934383,,de
+167,RE,Oasis - Wonderwall - Remastered,651,16,90417,,536955,40546989,,de
+168,-19,"Bleachers - Merry Christmas, Please Don't Call",2,149,90341,-122122,302804,302804,,de
+169,-38,Tom Petty and the Heartbreakers - Christmas All Over Again,47,20,89418,-150955,329791,4964096,,de
+170,RE,Bonez MC - Eines Tages (w/ RAF Camora),17,33,88670,,794581,2362418,,de
+171,RE,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1818,13,88462,,581364,189131299,,de
+172,-20,Dean Martin - Silver Bells,5,129,88196,-118572,294964,897358,,de
+173,-15,Gwen Stefani - Sleigh Ride,27,82,88041,-110498,286580,4253527,,de
+174,RE,Nirvana - Smells Like Teen Spirit - Remastered,648,51,88005,,549530,50646595,,de
+175,-22,Leony - Home to Me (w/ Giovanni Zarrella),4,150,86545,-118823,291913,615602,,de
+176,RE,"Chapo102 - SchÃ¶n, dass du da warst (w/ 102 Boyz)",88,20,86469,,767614,9620785,,de
+177,RE,Ravyn Lenae - Love Me Not,628,15,86391,,577524,78261910,,de
+178,-53,Dean Martin - Blue Christmas,13,101,85663,-165603,336929,1776591,,de
+179,RE,"HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra NatÃ©)",205,2,85585,,714543,35197499,,de
+180,RE,Olivia Rodrigo - the cure,217,8,85484,,638912,25869046,,de
+181,RE,Travis Scott - Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI),31,11,85265,,637425,5243786,,de
+182,-27,Natasha Bedingfield - Shake up Christmas 2011 (Official Coca-Cola Christmas Song),68,35,85173,-116350,286696,8174692,,de
+183,RE,Icegergert - ÐÐµ Ð²Ð¸Ð½Ð¾Ð²ÐµÐ½ (w/ A-THIS 52),21,53,85065,,636709,2144799,,de
+184,-33,Perry Como - (There's No Place Like) Home for the Holidays - 1959 Version,13,81,85003,-123152,293158,1937707,,de
+185,RE,The Goo Goo Dolls - Iris,785,9,84601,,631623,80438224,,de
+186,-26,JBS - Unterm Tannenbaum (w/ Bekkaa),4,131,84446,-112493,281385,639320,,de
+187,-33,Ronan Keating - Fairytale Of New York (w/ Moya Brennan),4,135,83042,-120285,286369,634015,,de
+188,-18,"Jonas Brothers - Coming Home This Christmas (w/ Disney, Kenny G)",5,144,82593,-104588,269774,678832,,de
+189,RE,Djo - End of Beginning,838,1,82589,,580399,125756929,,de
+190,RE,Journey - Don't Stop Believin' (2022 Remaster),1067,13,82484,,345723,110332053,,de
+191,RE,Katy Perry - Legendary Lovers,239,27,81783,,555296,24083919,,de
+192,RE,Linkin Park - In the End,3064,10,81626,,599648,248959885,,de
+193,RE,sombr - My Body Isn't Ready,115,31,81329,,652510,10967075,,de
+194,RE,TOTO - Africa,1061,14,80773,,246046,82826860,,de
+195,RE,Shawn Mendes - Treat You Better,645,2,80751,,599220,64925271,,de
+196,-25,Rod Stewart - Santa Claus Is Coming To Town,87,37,80562,-105745,266869,11239186,,de
+197,RE,HARDWICK - 7 MANN,111,1,80228,,459154,16531039,,de
+198,RE,va1e - Heimweh (w/ 808TOSH),6,100,80133,,384473,542637,,de
+199,RE,"Ski Aggu - Verschwommen x Von hier an blind (w/ Wir sind Helden, Ericson, Philemon)",56,14,80076,,636905,6700712,,de
+200,RE,Tory Lanez - The Color Violet,114,109,79978,,362505,7946277,,de
