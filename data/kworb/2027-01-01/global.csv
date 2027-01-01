@@ -1,0 +1,201 @@
+pos,trend,artist_title,days,peak,streams,streams_change,seven_day,total,track_id,region
+1,=,Ashe - Stop The Wedding!,114,1,4064849,+244463,24933653,377523921,,global
+2,+1,"KAROL G - BbY WOW (w/ Judeline, rusowsky)",141,1,3650476,+98473,23809376,634518846,,global
+3,-1,SIENNA SPIRO - The End Of The World,23,2,3643842,+20992,24115764,61736281,,global
+4,=,Olivia Rodrigo - the cure,223,1,3282876,-70999,21266587,748717080,,global
+5,=,Tate McRae - Housewife,76,1,3223651,+112976,19070600,307697758,,global
+6,+1,Jamie Miller - Babydoll,88,5,3124188,+234864,19131674,224277064,,global
+7,-1,"Justice - Flower In A Hurricane (w/ Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard)",62,1,2969414,-15872,19116029,188609994,,global
+8,=,sombr - back to friends,653,1,2947831,+82853,18292757,2434600495,,global
+9,=,ADÃLA - Ain't In LA,155,2,2899246,+92841,17739458,436515930,,global
+10,+1,Justin Bieber - Beauty And A Beat (w/ Nicki Minaj),307,1,2696999,+118326,16843602,1093923037,,global
+11,+1,"DG e BatidÃ£o Stronda - Resenha 011 (w/ Mc Livinho, Mc Lele JP, MC Jvila, DLIMA7, Davi Motta, Iguzin, Mc Davi, Mc Don Juan, Gaab, MC Dricka, MC Mari)",30,11,2670268,+168856,19264668,73372038,,global
+12,-2,Katy Perry - The One That Got Away,287,3,2649350,+51079,16578628,792112777,,global
+13,+2,ADÃLA - Nicole Kidman,118,2,2562721,+113616,15440818,391701371,,global
+14,=,Arctic Monkeys - Do I Wanna Know?,1532,13,2553316,+90490,15651443,1379380499,,global
+15,+1,Olivia Dean - Man I Need,498,2,2506710,+164579,14684784,1644662331,,global
+16,-3,Lady Gaga - Die With A Smile (w/ Bruno Mars),867,1,2439770,-43769,16244307,4189880575,,global
+17,+1,The Goo Goo Dolls - Iris,1203,6,2353392,+113749,14275561,2592856797,,global
+18,-1,Anuel AA - Vuelve,42,17,2331140,+60310,14966073,76926225,,global
+19,+3,Fuerza Regida - Suzuki (from GTAVI: The Album) (w/ Grand Theft Auto VI),73,5,2312129,+113894,14889773,174433667,,global
+20,+4,The Neighbourhood - Sweater Weather,2404,10,2281753,+124704,14319555,4496598681,,global
+21,-1,Malcolm Todd - Earrings,276,1,2278272,+71284,14281373,830501990,,global
+22,+9,The Killers - Mr. Brightside,1966,22,2266556,+206920,13036115,2215837837,,global
+23,-4,Ravyn Lenae - Love Me Not,652,5,2247478,+11181,14354277,1618651037,,global
+24,+4,The Police - Every Breath You Take,1903,6,2243867,+122519,13873748,2906102155,,global
+25,-2,Olivia Rodrigo - stupid song,202,1,2217810,+59865,13406381,581326442,,global
+26,+4,Djo - End of Beginning,1048,1,2199173,+132998,13097893,3060767748,,global
+27,-2,Neton Vega - Olimpo (w/ Fuerza Regida),63,24,2190954,+40555,14694782,121625868,,global
+28,-7,Shawn Mendes - Treat You Better,853,4,2169982,-31359,14416626,1244935437,,global
+29,-3,Olivia Rodrigo - deja vu,715,3,2154496,+16356,13897385,1215447302,,global
+30,+9,Ella Langley - Choosin' Texas,364,8,2085488,+190853,12104633,856099585,,global
+31,+1,SIENNA SPIRO - Great Expectation,176,12,2078233,+41548,13080507,345940508,,global
+32,-3,P!nk - Just Give Me a Reason (w/ Nate Ruess),218,11,2074691,-30845,13533292,298679805,,global
+33,-6,Temper City - Self Aware,269,5,2016542,-106286,13327530,692068009,,global
+34,=,Faouzia - UNETHICAL,91,34,2007637,+41267,12372465,135261601,,global
+35,-2,Arctic Monkeys - I Wanna Be Yours,1638,11,1998276,+20509,12923058,3652871343,,global
+36,-1,Billie Eilish - BIRDS OF A FEATHER,958,1,1959822,+7198,12103376,4132538233,,global
+37,=,Gigi Perez - Sailor Song,865,5,1950388,+19450,12617684,2329015881,,global
+38,-2,Olivia Dean - So Easy (To Fall In Love),460,5,1949834,+7132,12048411,1230590924,,global
+39,+16,Michael Jackson - Billie Jean,647,1,1920640,+214868,11860572,1356886864,,global
+40,+4,Finn Askew - Music All Over Her Body,15,40,1917325,+122015,8357797,22254956,,global
+41,+12,Alex Warren - Ordinary,691,1,1915367,+198902,9738992,2337004049,,global
+42,-4,Radiohead - Creep,1126,22,1905317,-7089,12354877,1896685634,,global
+43,-3,Rey Quinto - ATRAVESAO (w/ Peso Pluma),31,40,1857477,-10656,12076718,54312201,,global
+44,+1,Dominic Fike - Babydoll,403,1,1855585,+62294,11607968,1233893046,,global
+45,-2,BTS - SWIM,286,1,1823274,+2048,11948594,1100053680,,global
+46,+11,BESTie - Love Options,13,46,1815814,+132137,9287498,19048428,,global
+47,+26,Bad Bunny - BAILE INoLVIDABLE,725,2,1809423,+269149,10605498,1902750945,,global
+48,-2,Harry Styles - Coming Up Roses,94,8,1806787,+17467,9979148,182365705,,global
+49,-8,GDEE - Alice,24,29,1800177,-36568,12419547,39676762,,global
+50,=,Season 25 - Shotta's.,53,50,1798877,+37533,11254148,83589575,,global
+51,=,Tame Impala - Loser,152,1,1797394,+44867,9970190,370934081,,global
+52,-10,Harry Styles - Sign of the Times,614,13,1796623,-26503,10104235,893912065,,global
+53,+9,Oasis - Wonderwall - Remastered,1167,1,1776411,+157567,10922892,1212896705,,global
+54,+2,Bad Bunny - DtMF,725,1,1771605,+71767,11346726,2312622101,,global
+55,+10,Felipe e Rodrigo - PÃ³s - Ao Vivo,83,7,1768208,+153174,13129819,167851990,,global
+56,+99,Clave Especial - SIETE,4,56,1758852,+564933,5286328,5286328,,global
+57,+7,Arctic Monkeys - 505,1820,40,1756447,+140038,9362493,2705769785,,global
+58,+2,Ariana Grande - hate that i made you love me,215,1,1756260,+103814,9299320,659596720,,global
+59,-10,The Weeknd - Starboy (w/ Daft Punk),2379,1,1755117,-10762,11524744,4130485861,,global
+60,-12,Hamza Malik - Alfaaz (w/ Zain Zohaib),88,26,1729175,-39839,12412694,145882625,,global
+61,-14,"The Weeknd - One Of The Girls (w/ JENNIE, Lily-Rose Depp)",1180,2,1713899,-60523,11388487,2921718160,,global
+62,+12,sombr - My Body Isn't Ready,114,61,1698203,+161141,7269389,155464039,,global
+63,-4,Bruno Mars - Locked out of Heaven,1831,14,1690304,+21258,9378486,2561791306,,global
+64,+2,Taylor Swift - The Fate of Ophelia,452,1,1686253,+87787,7362199,1818976928,,global
+65,+13,"Drake - One Dance (w/ Wizkid, Kyla)",2417,1,1664947,+157649,7394792,3648938326,,global
+66,+5,"DG e BatidÃ£o Stronda - Resenha 062 (w/ Mc Livinho, Humberto & Ronaldo, MC Mari, Sofia Reis, Camila Miranda, Mc Don Juan, Panda, Davi Motta, MC Jvila, Iguzin, MC Dricka, MC LUUKY, MC Kevinho, JoÃ£o Neto & Frederico, Gaab, Bruno & Denner, MC Marks, Thiago Brava, Vitti, Mc Davi, DLIMA7)",17,59,1657267,+83616,12251840,28117772,,global
+67,-9,"El Bogueto - Cuando No Era Cantante RMX - Remix (w/ Anuel AA, Fuerza Regida, Yung Beef)",177,39,1644616,-29195,11092440,271493873,,global
+68,-7,Dave - Raindance (w/ Tems),392,5,1642754,+15546,9337383,941489641,,global
+69,-17,Sia - Snowman,389,4,1633740,-91568,36689523,1031464950,,global
+70,-7,SIENNA SPIRO - Die On This Hill,383,8,1609478,-7918,7552236,724634574,,global
+71,+8,Lord Huron - The Night We Met,1609,15,1609299,+113220,7251845,2909143011,,global
+72,-4,"Don Toliver - VOGUE (w/ Tame Impala, FKA twigs)",26,11,1607804,+26874,9351364,57387179,,global
+73,+23,Kendrick Lamar - All The Stars (w/ SZA),1297,2,1597851,+191613,6915210,2239494601,,global
+74,+12,Miguel - Sure Thing,748,14,1595956,+151622,7018738,1135744653,,global
+75,=,Mac Miller - Cinderella (w/ Ty Dolla $ign),224,18,1570383,+33831,9002151,436658978,,global
+76,-22,Wham! - Last Christmas,623,1,1560600,-148285,61816731,2113106460,,global
+77,-10,Nirvana - Smells Like Teen Spirit - Remastered,1010,67,1559210,-23034,8895806,1230225080,,global
+78,-9,Evanescence - Bring Me To Life,624,41,1554072,-25637,8779908,895424444,,global
+79,+6,Shakira - Dai Dai (w/ Burna Boy),222,1,1550681,+96966,7094879,619826055,,global
+80,+12,Bruno Mars - Risk It All,305,1,1527497,+113261,6896869,780930108,,global
+81,+6,Ed Sheeran - Shape of You,3097,1,1524394,+96228,6951334,4643512915,,global
+82,-12,Zara Larsson - Lush Life,1027,4,1506896,-72804,7371449,1447929224,,global
+83,+1,No Doubt - Don't Speak,5,83,1503666,+45547,6750916,6750916,,global
+84,-8,Jennifer Lopez - On The Floor (w/ Pitbull),217,21,1499450,-29238,7129433,371049470,,global
+85,+3,Benson Boone - Beautiful Things,1075,1,1495879,+74354,6731273,3279209026,,global
+86,-6,Olivia Rodrigo - drop dead,256,1,1491842,+2575,7077443,671506031,,global
+87,+7,Fuerza Regida - Es de Tejas,20,87,1483257,+73590,9724866,27045524,,global
+88,-11,Billie Eilish - WILDFLOWER,956,8,1477013,-46013,7158729,2364709436,,global
+89,-6,The Neighbourhood - Reflections,149,54,1476969,-5275,7188355,209825081,,global
+90,+5,Vance Joy - Riptide,2868,16,1457922,+51229,6670859,3165472666,,global
+91,+17,Sam Fender - Rein Me In (w/ Olivia Dean),305,45,1455397,+104830,6401325,491583904,,global
+92,+1,Gracie Abrams - Thatâs So True,721,3,1449658,+37646,6636015,1893511936,,global
+93,+14,JoÃ£o Gustavo e Murilo - Postinho de Gasolina (w/ Grelo),91,25,1448596,+85009,11219595,141103310,,global
+94,+19,Guns N' Roses - Sweet Child O' Mine,716,78,1441866,+103005,6399581,878132906,,global
+95,-14,Lana Del Rey - Young And Beautiful,582,74,1434694,-51584,6962860,750838530,,global
+96,-24,Dua Lipa - Training Season,307,7,1433446,-131193,7109743,570181838,,global
+97,+40,"PEDRO SAMPAIO - BATE COXA (w/ Mc Iguinho Ct, Gordinho Bolado, MC Marsha)",4,97,1432566,+178569,2686563,5203301,,global
+98,+28,Post Malone - Sunflower - Spider-Man: Into the Spider-Verse (w/ Swae Lee),2564,1,1432056,+147825,6334583,4012361291,,global
+99,+55,SHEAN - ako ang bagyo,61,57,1425412,+227495,4807812,81121571,,global
+100,+6,Danny Ocean - Me RehÃºso,870,18,1415607,+42509,7864781,1137010741,,global
+101,-11,CODE KUNST - Love is Blind (Feat. Jung Kook of BTS) (w/ Jung Kook),27,8,1414379,-3329,8374153,52793117,,global
+102,+13,French Montana - Unforgettable (w/ Swae Lee),1190,3,1413580,+94729,6383143,1722387285,,global
+103,-3,Coldplay - Viva La Vida,1611,27,1413561,+14956,6630453,2504878632,,global
+104,+44,Fleetwood Mac - Dreams - 2001 Remaster,259,43,1405743,+196623,6068512,418731605,,global
+105,-2,ILLIT - ì²´í¬íê² ì´,46,69,1405467,+12947,6786636,61235256,,global
+106,+24,DJ Snake - Let Me Love You (w/ Justin Bieber),1080,2,1402948,+133566,6146845,1717859639,,global
+107,RE,Tory Lanez - The Color Violet,381,60,1395430,,1395430,472773419,,global
+108,-3,The Weeknd - Blinding Lights,2581,1,1394090,+17672,6535392,5640822747,,global
+109,-5,Fuerza Regida - COQUETA (w/ Grupo Frontera),592,76,1393256,+8575,9854034,805533305,,global
+110,+1,"Tyler, The Creator - See You Again (w/ Kali Uchis)",1347,13,1392993,+53423,6538349,2410704388,,global
+111,+31,Tears For Fears - Everybody Wants To Rule The World,1197,36,1391893,+157801,6037797,1519587072,,global
+112,-14,Cigarettes After Sex - Apocalypse,1575,44,1391876,-9950,6649674,2225314709,,global
+113,+9,Rihanna - Don't Stop The Music,394,56,1389318,+99230,6090547,551758537,,global
+114,-4,Michael Jackson - Beat It,268,5,1385719,+40125,6525264,623357715,,global
+115,-33,Ariana Grande - Into You,556,12,1385687,-96998,6815342,646329765,,global
+116,-19,Bruno Mars - Just the Way You Are,1479,24,1374837,-30809,6553234,2121096415,,global
+117,-16,The 1975 - About You,136,85,1373911,-22740,6895761,172611724,,global
+118,-9,Bad Bunny - EoO,719,4,1373133,+26677,7847063,1443360721,,global
+119,+33,TLC - No Scrubs,113,47,1368671,+169813,4813863,161953894,,global
+120,+4,The Chainsmokers - Closer (w/ Halsey),2029,1,1366615,+81400,6108072,2559898845,,global
+121,-3,Anuel AA - Neblina (w/ Ovy On The Drums),24,22,1366493,+52764,4914441,33385824,,global
+122,-33,Katy Perry - Legendary Lovers,89,89,1364435,-56822,6630001,106359133,,global
+123,-4,JAÅ¸-Z - Empire State Of Mind (w/ Alicia Keys),165,81,1363296,+55169,6234290,213021224,,global
+124,-7,Steve Lacy - nothing,54,86,1356012,+39815,6457403,71611578,,global
+125,-9,OneRepublic - Counting Stars,2775,31,1354853,+36365,6239791,2759787389,,global
+126,+3,Emmanuel Cortes - Amor,194,75,1354052,+81671,6155346,254216941,,global
+127,-25,The Weeknd - Die For You,1735,9,1352562,-41172,6514427,2849089188,,global
+128,-3,Gorillaz - Feel Good Inc,721,39,1339595,+54601,6108592,1078279163,,global
+129,-15,Myke Towers - Te Imagino,8,110,1336485,+15828,6308434,10180009,,global
+130,-3,Coldplay - Yellow,2184,15,1334380,+52165,6054552,3391768057,,global
+131,-3,Keane - Somewhere Only We Know,1456,60,1327323,+48158,6034190,1960903692,,global
+132,+2,Linkin Park - In the End,1290,8,1321865,+57655,4860611,1877677799,,global
+133,RE,KAROL G - Si Antes Te Hubiera Conocido,857,4,1319447,,1319447,1965678378,,global
+134,+59,Black Eyed Peas - I Gotta Feeling,171,33,1314271,+183378,2445164,214037157,,global
+135,+21,"Pitbull - Give Me Everything (w/ Ne-Yo, AFROJACK, Nayer)",775,58,1313392,+123411,4690171,1082098189,,global
+136,+36,Anuel AA - Amanece (w/ Haze),224,20,1311158,+148236,4612176,253410603,,global
+137,-38,Rihanna - Kiss It Better,301,74,1310425,-90034,6556880,281618374,,global
+138,-15,Rihanna - We Found Love (w/ Calvin Harris),1079,18,1285383,-3293,5908078,1316533303,,global
+139,+31,Hoobastank - The Reason,71,105,1283108,+116987,3557703,88547099,,global
+140,+6,Tame Impala - Dracula - JENNIE Remix (w/ JENNIE),316,7,1282196,+66579,4775645,635658061,,global
+141,-21,Rihanna - Only Girl (In The World),398,45,1275965,-25489,4842203,526200120,,global
+142,+3,Shawn Mendes - There's Nothing Holdin' Me Back,822,5,1274816,+51498,5900078,1071560231,,global
+143,-10,Lady Gaga - Poker Face,553,24,1274615,+7044,6032122,724897314,,global
+144,-9,a-ha - Take on Me - 2015 Remaster,171,60,1272604,+12550,5956954,218708068,,global
+145,-54,Mariah Carey - All I Want for Christmas Is You,682,1,1272289,-143142,53940307,2417793212,,global
+146,-3,Olivia Rodrigo - traitor,664,7,1272035,+47421,5874545,1127473346,,global
+147,-35,Rihanna - Umbrella (w/ JAÅ¸-Z),253,15,1271576,-67650,6094901,338744629,,global
+148,-12,Lady Gaga - Paparazzi,82,91,1270022,+10119,5934836,99667634,,global
+149,RE,Journey - Don't Stop Believin' (2022 Remaster),617,40,1261208,,1261208,885899394,,global
+150,+26,Sabrina Carpenter - Espresso,939,1,1259519,+101116,3531825,3206030987,,global
+151,-2,AC/DC - Thunderstruck,180,104,1259394,+51673,4654941,223179069,,global
+152,+16,Empire Of The Sun - We Are The People,484,63,1259174,+88384,4577526,674864298,,global
+153,+28,TOTO - Africa,942,66,1257158,+115754,2398562,915727861,,global
+154,+12,"HUNTR/X - Golden (w/ EJae, AUDREY NUNA, REI AMI, KPop Demon Hunters Cast)",536,1,1254980,+80206,5839126,2016001913,,global
+155,+16,AC/DC - Back In Black,24,133,1249345,+85801,4586968,23474368,,global
+156,-9,Oscar Maydon - Tu Boda (w/ Fuerza Regida),311,4,1248162,+32887,5882543,686204496,,global
+157,-16,Olivia Rodrigo - honeybee,194,4,1246613,+10987,4783238,342944811,,global
+158,-20,Anuel AA - Las mas bonitas son p#tas,61,53,1243726,-9641,5990154,76516872,,global
+159,+8,Steve Lacy - oh yeah?,131,15,1240022,+65507,4631050,214426385,,global
+160,-20,RAYE - WHERE IS MY HUSBAND!,447,5,1238869,-4177,4711725,1147121311,,global
+161,RE,Creedence Clearwater Revival - Have You Ever Seen The Rain,665,58,1237893,,1237893,900485272,,global
+162,+11,HUGEL - Jamaican (Bam Bam) (w/ SOLTO (FR)),262,21,1237796,+75248,4585764,437194764,,global
+163,+2,STELLA LEFTY - Boston,172,64,1234697,+58246,4583532,229121770,,global
+164,-32,"Natanael Cano - DMX - Olivia La Flaka 2 (w/ Tito Double P, Victor Mendivil, Ovi)",11,106,1233682,-35152,7966834,15288716,,global
+165,+29,Mazzy Star - Fade Into You,116,73,1232003,+103013,2360993,147066377,,global
+166,-35,Radiohead - Let Down,450,49,1230841,-38274,6106430,658271363,,global
+167,+23,The Script - The Man Who Can't Be Moved,414,79,1229307,+93665,4522516,548906379,,global
+168,-6,FINNEAS - My Moon My Man,30,60,1228032,+44545,4647852,44622699,,global
+169,-16,Fuerza Regida - Marlboro Rojo,425,13,1227037,+28745,5801648,727436922,,global
+170,-26,Anuel AA - Sexo Nama (w/ De La Rose),32,12,1226914,+2457,5838443,50907742,,global
+171,+9,Eagles - Hotel California - 2013 Remaster,12,82,1226308,+84720,4517846,10496020,,global
+172,+2,"Macklemore & Ryan Lewis - Can't Hold Us (w/ Macklemore, Ryan Lewis, Ray Dalton)",1448,47,1224273,+62841,3512086,1867823847,,global
+173,-22,"MC Jvila - Geme Baixo (w/ Menor MC, Honaiser, DJ Dael, DJ JOÃO PEREIRA, G.A, Galdino)",25,119,1217355,+15974,7411669,31331125,,global
+174,-17,Justin Bieber - Baby (w/ Ludacris),190,5,1216720,+28533,5770051,326058012,,global
+175,RE,Don Omar - Danza Kuduro (w/ Lucenzo),1059,45,1205566,,1205566,1493557609,,global
+176,-37,Glass Animals - Heat Waves,1493,1,1202529,-45028,5868946,3181321274,,global
+177,+5,The Cranberries - Linger - Remastered 2026,88,68,1198439,+57210,4501316,111421685,,global
+178,-20,Olivia Rodrigo - drivers license,700,1,1196618,+10454,4592803,1605141442,,global
+179,+17,"DG e BatidÃ£o Stronda - Resenha dos Amigos 4.0 (w/ Luan Pereira, ZÃ© Vaqueiro, Felipe Amorim, J. Eskine, DLIMA7, Davi Motta, Iguzin, Ana Liz, Sofia Reis, Camila Miranda, Bernardo Gomes, Du Love)",18,125,1196264,+75156,7554682,23842177,,global
+180,-21,Justin Bieber - Confident - Single Version (w/ Chance the Rapper),385,6,1195722,+10493,4619445,564784835,,global
+181,+11,"HUGEL - Movin' To The Sun (w/ Imael Angel, Ultra NatÃ©)",151,46,1194667,+62509,3418430,220789747,,global
+182,RE,Lana Del Rey - Summertime Sadness,1185,74,1190797,,2304446,1526073234,,global
+183,+14,Paal Dabba - Aeroplane,5,126,1189406,+71039,5786275,5786275,,global
+184,-63,Eminem - Love The Way You Lie (w/ Rihanna),114,110,1189094,-101977,5948729,145252931,,global
+185,RE,Teddy Swims - Lose Control,1095,5,1187368,,1187368,2644946265,,global
+186,-17,Tame Impala - The Less I Know The Better,749,79,1184143,+15645,4536388,794807278,,global
+187,-37,Ed Sheeran - Perfect,3321,3,1183516,-23286,4662816,3860186113,,global
+188,-24,Prince - Purple Rain,157,29,1181142,+4358,4620046,216393415,,global
+189,-5,One Direction - Night Changes,1379,6,1176475,+35800,3432779,1715478265,,global
+190,RE,Bruno Mars - That's What I Like,1523,5,1174798,,1174798,2211373386,,global
+191,-31,Maroon 5 - Payphone (w/ Wiz Khalifa),979,46,1172273,-12936,4575755,1136200992,,global
+192,-13,David Guetta - Titanium (w/ Sia),185,136,1171799,+29722,2313876,95413622,,global
+193,RE,The Outfield - Your Love,257,95,1167129,,1167129,337533082,,global
+194,-5,Bon Jovi - Livin' On A Prayer,36,157,1166515,+29801,3392286,42925529,,global
+195,RE,ROSÃ - APT. (w/ Bruno Mars),757,1,1166337,,3282022,2631445189,,global
+196,-35,Charlie Puth - We Don't Talk Anymore (w/ Selena Gomez),1036,9,1163301,-20658,4545869,1064687434,,global
+197,RE,KATSEYE - Gabriela,460,7,1160630,,1160630,970342666,,global
+198,RE,Shakira - Hips Don't Lie (w/ Wyclef Jean),565,25,1159974,,1159974,791391736,,global
+199,NEW,Britney Spears - Criminal,1,199,1157552,,1157552,1157552,,global
+200,RE,Omar Camacho - King of Watches,3,199,1156979,,1156979,3659147,,global
